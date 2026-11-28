@@ -352,7 +352,7 @@
         ],
         "category": "Collections"
       },
-      "repo_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-sync",
+      "repo_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
       "binaries": {
         "darwin/arm64": {
           "url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases/download/v1.1.0/mdblist-nexus-darwin-arm64",

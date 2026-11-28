@@ -21,14 +21,14 @@ https://raw.githubusercontent.com/spaceabovethetrees/silo-plugins/main/repositor
 
 | Plugin | ID | Category | Platforms | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **[MDBList Sync](https://github.com/spaceabovethetrees/silo-plugin-mdblist-sync)** | `community.mdblist-sync` | Collections | `linux/amd64`, `linux/arm64`, `darwin/arm64`, `windows/amd64` | Synchronizes private, unlisted, and public MDBList lists (`Dynamic`, `AI`, `Static`, `Feed`, `Liked`, `External`) into dedicated Silo collections. |
+| **[MDBList Nexus](https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus)** | `community.mdblist-sync` | Collections | `linux/amd64`, `linux/arm64`, `darwin/arm64`, `windows/amd64` | Synchronizes private, unlisted, and public MDBList lists (`Dynamic`, `AI`, `Static`, `Feed`, `Liked`, `External`, and Official lists) plus Watchlist into dedicated Silo collections, with unified public search & explore. Requires an active MDBList Patron/Supporter tier (`Basic`, `Standard`, `Plus`, or `VIP`). |
 
 ---
 
 ## Transparency & Support
 
 * **Pre-Release Software:** These are community-developed plugins built for Silo Server (which is currently pre-release software). Always maintain regular backups and use plugins at your own risk.
-* **Open Source:** All plugin source code is open for inspection in each linked repository.
+* **Source-Available:** Plugin source code is publicly available for inspection in each linked repository under its respective license.
 * **Bug Reports & Feature Requests:** Please submit feedback through the built-in reporting tool inside the respective plugin UI or open an issue in the plugin's GitHub repository.
 
 ---
