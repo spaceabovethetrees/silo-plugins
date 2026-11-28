@@ -8,9 +8,9 @@
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "MDBList Nexus",
-          "summary": "Keep your private and unlisted MDBList lists (Static, Dynamic, AI, Feed, Liked, External & Official) plus Watchlist in sync with Silo Collections — with public search & explore.",
-          "description_markdown": "**MDBList Nexus** synchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n### Built Exclusively for MDBList Patrons / Supporters\nThis plugin requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n### Key Features\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Ordering:** Map lists across **Movies** and **TV Shows** libraries, optionally mirror MDBList rank order (up to Silo's 200-item ordering limit), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 7-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of MDBList Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
-          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key** (from **Admin → Sign-In & Security → API Keys**) below.\n2. Open **MDBList Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default — you can choose a more frequent schedule directly inside the plugin under **Tasks**.",
+          "summary": "Keep your private and unlisted MDBList lists (Static, Dynamic, AI, Feed, Liked, External & Official) plus Watchlist in sync with Silo Collections \u2014 with public search & explore.",
+          "description_markdown": "**MDBList Nexus** synchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n### Built Exclusively for MDBList Patrons / Supporters\nThis plugin requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) \u2014 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n### Key Features\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Ordering:** Map lists across **Movies** and **TV Shows** libraries, optionally mirror MDBList rank order (up to Silo's 200-item ordering limit), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 7-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of MDBList Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data \u2014 use at your own risk.*",
+          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key** (from **Admin \u2192 Sign-In & Security \u2192 API Keys**) below.\n2. Open **MDBList Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default \u2014 you can choose a more frequent schedule directly inside the plugin under **Tasks**.",
           "homepage_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
           "source_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
           "support_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/issues",
@@ -36,136 +36,7 @@
             "type": "http_routes.v1",
             "id": "web-ui",
             "display_name": "MDBList Nexus Page",
-            "description": "Administrator page for managing private and public MDBList collection sync.",
-            "http_routes": {
-              "routes": [
-                {
-                  "id": "ui",
-                  "method": "GET",
-                  "path": "/",
-                  "access": "admin",
-                  "navigable": true,
-                  "navigation_label": "MDBList Nexus",
-                  "navigation_kind": "admin"
-                },
-                {
-                  "id": "styles-css",
-                  "method": "GET",
-                  "path": "/styles.css",
-                  "access": "admin",
-                  "static_asset": true
-                },
-                {
-                  "id": "app-js",
-                  "method": "GET",
-                  "path": "/app.js",
-                  "access": "admin",
-                  "static_asset": true
-                },
-                {
-                  "id": "state",
-                  "method": "GET",
-                  "path": "/api/state",
-                  "access": "admin"
-                },
-                {
-                  "id": "refresh",
-                  "method": "POST",
-                  "path": "/api/refresh",
-                  "access": "admin"
-                },
-                {
-                  "id": "rules",
-                  "method": "PUT",
-                  "path": "/api/rules",
-                  "access": "admin"
-                },
-                {
-                  "id": "sync",
-                  "method": "POST",
-                  "path": "/api/sync",
-                  "access": "admin"
-                },
-                {
-                  "id": "locales",
-                  "method": "GET",
-                  "path": "/locales/*",
-                  "access": "admin"
-                },
-                {
-                  "id": "logs-get",
-                  "method": "GET",
-                  "path": "/api/logs",
-                  "access": "admin"
-                },
-                {
-                  "id": "logs-del",
-                  "method": "DELETE",
-                  "path": "/api/logs",
-                  "access": "admin"
-                },
-                {
-                  "id": "col-del",
-                  "method": "POST",
-                  "path": "/api/delete-collection",
-                  "access": "admin"
-                },
-                {
-                  "id": "settings-put",
-                  "method": "PUT",
-                  "path": "/api/settings",
-                  "access": "admin"
-                },
-                {
-                  "id": "schedule",
-                  "method": "POST",
-                  "path": "/api/schedule",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "logs-anon",
-                  "method": "GET",
-                  "path": "/api/logs/anonymized",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "changelog",
-                  "method": "GET",
-                  "path": "/api/changelog",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-discover",
-                  "method": "GET",
-                  "path": "/api/mdblist/discover",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-like",
-                  "method": "POST",
-                  "path": "/api/mdblist/like",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-unlike",
-                  "method": "POST",
-                  "path": "/api/mdblist/unlike",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                }
-              ]
-            }
+            "description": "Administrator page for managing private and public MDBList collection sync."
           },
           {
             "type": "event_consumer.v1",
@@ -195,7 +66,7 @@
                 {
                   "key": "silo_api_key",
                   "label": "Silo Admin API Key",
-                  "description": "Administrator API key created in Admin → Sign-In & Security → API Keys.",
+                  "description": "Administrator API key created in Admin \u2192 Sign-In & Security \u2192 API Keys.",
                   "control": 3,
                   "required": true,
                   "secret": true
