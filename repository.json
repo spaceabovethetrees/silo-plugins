@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.3.0-beta.1",
-        "checksum": "68716a576e773c6287bdf35cc11bf50956a30800bffe6d9a5e3e1656a20f4d1b",
+        "version": "1.3.0-beta.2",
+        "checksum": "5e8bdda779ddae6075d056abce56455632429e62628122183ef9855a7b033e20",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -160,6 +160,62 @@
                   "id": "mdblist-unlike",
                   "method": "POST",
                   "path": "/api/mdblist/unlike",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-preview-get",
+                  "method": "GET",
+                  "path": "/api/poster/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-preview-post",
+                  "method": "POST",
+                  "path": "/api/poster/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-settings-put",
+                  "method": "PUT",
+                  "path": "/api/poster/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-regenerate-post",
+                  "method": "POST",
+                  "path": "/api/poster/regenerate",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-artwork-get",
+                  "method": "GET",
+                  "path": "/api/poster/artwork",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-extract-colors-post",
+                  "method": "POST",
+                  "path": "/api/poster/extract-colors",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-delete",
+                  "method": "DELETE",
+                  "path": "/api/poster",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -330,6 +386,62 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "poster-preview-get",
+            "method": "GET",
+            "path": "/api/poster/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-preview-post",
+            "method": "POST",
+            "path": "/api/poster/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-settings-put",
+            "method": "PUT",
+            "path": "/api/poster/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-regenerate-post",
+            "method": "POST",
+            "path": "/api/poster/regenerate",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-artwork-get",
+            "method": "GET",
+            "path": "/api/poster/artwork",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-extract-colors-post",
+            "method": "POST",
+            "path": "/api/poster/extract-colors",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-delete",
+            "method": "DELETE",
+            "path": "/api/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -355,20 +467,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.1/nexus-darwin-arm64",
-          "checksum": "554b0090bac3ce13e0bf6a0e9f2cb1c7582a1b084786bd25fcc346dd8282abdd"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.2/nexus-darwin-arm64",
+          "checksum": "b90a426129e267933749791d6f69214b73454e91e7b373aa518b404d4bf7f01f"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.1/nexus-linux-amd64",
-          "checksum": "68716a576e773c6287bdf35cc11bf50956a30800bffe6d9a5e3e1656a20f4d1b"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.2/nexus-linux-amd64",
+          "checksum": "5e8bdda779ddae6075d056abce56455632429e62628122183ef9855a7b033e20"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.1/nexus-linux-arm64",
-          "checksum": "ee69b34bce98cdd6d68985556abccc62c3fe18649cb2a6cc32f0418ce07c2624"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.2/nexus-linux-arm64",
+          "checksum": "c157910347755f033f53c1ab3e18f7c54c2be6861938cda78662aeb8a8bb1f3e"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.1/nexus-windows-amd64.exe",
-          "checksum": "ecac5fb6dbc545a5c9ea52f6d0b161c702d8ea5b8a2351200944dfb5c61d083c"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.2/nexus-windows-amd64.exe",
+          "checksum": "36b3f357f59b736995dba3f88a206420cb36b33ed41dac8195c41ad5f9cbfd4d"
         }
       }
     }
