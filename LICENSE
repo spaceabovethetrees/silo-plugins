@@ -1,49 +1,58 @@
 SpaceAboveTheTrees Silo Plugins Source-Available License (v1.0)
 Copyright (c) 2026 spaceabovethetrees. All rights reserved.
 
-This license governs the use, modification, and distribution of the
-SpaceAboveTheTrees Silo Plugins repository, including its catalog metadata,
-manifest schemas, build scripts, workflows, assets, and documentation
-(collectively, the "Catalog").
+This license governs the access, use, and handling of the SpaceAboveTheTrees
+Silo Plugins repository, including its catalog metadata, manifest schemas,
+build scripts, workflows, assets, and documentation (collectively, the
+"Catalog").
 
-1. PERMITTED USE (UNMODIFIED CATALOG)
-   You are granted a non-exclusive, non-transferable, revocable license to
-   access, download, and use unmodified official catalog metadata and scripts
-   from this repository for personal or internal use with Silo Server, and to
-   inspect the source files on the official GitHub repository.
+1. PERMITTED USE (TRANSPARENCY & UNMODIFIED CATALOG ACCESS)
+   You are granted a non-exclusive, non-transferable, revocable license to:
+   a) Inspect and audit the files in this repository on GitHub or via a
+      private local clone for personal security and transparency verification.
+   b) Access and reference the official unmodified catalog URL in your own
+      Silo Server instance to install and update official plugins maintained
+      in this repository for personal or internal use.
 
-2. RESTRICTIONS ON MODIFICATION, PUBLIC FORKS & REDISTRIBUTION
-   a) Private Testing & Contributions Only: You may fork the official
-      repository on GitHub solely for private, non-public testing or for
-      preparing Pull Requests submitted back to the official upstream
-      repository.
-   b) No Unauthorized Public Derivatives: You may NOT publish, host,
-      distribute, sublicense, or make available to third parties any modified
-      version, public fork, derivative plugin catalog, or repackaged catalog
-      metadata or scripts based in whole or in part on the Catalog without
-      prior written permission from the Copyright Holder.
-   c) Integrity of Notices & Metadata: You may NOT remove, bypass, disable,
-      or alter plugin attribution, licensing notices, or non-affiliation
-      disclaimers in any distributed or publicly accessible copy of the Catalog.
-   d) Trademarks & Branding: This license grants no permission to use the
-      names "SpaceAboveTheTrees" or "Nexus" or their brand assets to endorse
-      or promote derivative works.
+2. STRICT PROHIBITIONS (NO PUBLIC FORKS, MODIFICATIONS, OR REDISTRIBUTION)
+   a) No Public Forks or Mirrors: You may NOT create public forks on GitHub or
+      mirror, re-host, or publish the repository, catalog metadata, scripts, or
+      assets in any public location. Any local clone or copy must remain
+      strictly private on your own machine for personal code inspection only.
+   b) No Modifications or Derivative Catalogs: You may NOT modify, repackage,
+      or create derivative plugin catalogs, schemas, or build pipelines based
+      in whole or in part on the Catalog.
+   c) No Redistribution: You may NOT distribute, sublicense, sell, or make
+      available to third parties any original or modified copy of the Catalog
+      or its files.
+   d) Integrity of Notices & Metadata: You may NOT remove, bypass, disable, or
+      alter plugin attribution, licensing files, copyright notices, or
+      non-affiliation disclaimers.
+   e) Trademarks & Branding: This license grants no rights to use the names
+      "SpaceAboveTheTrees" or "Nexus" or any associated brand assets or banners
+      in other projects or to promote derivative works.
 
-3. CONTRIBUTIONS (PULL REQUESTS)
-   By submitting a Pull Request, patch, or other contribution to the official
-   repository, you grant the Copyright Holder a perpetual, worldwide,
-   non-exclusive, royalty-free, irrevocable license to use, reproduce,
-   modify, distribute, and relicense your contribution as part of the Catalog.
+3. SOLO DEVELOPMENT, PULL REQUESTS & ISSUE FEEDBACK
+   The Catalog is exclusively developed and maintained by spaceabovethetrees as
+   a solo developer. External code submissions and Pull Requests are neither
+   accepted nor reviewed. Users are welcome to submit bug reports and feature
+   requests via GitHub Issues on the official repository; by submitting any
+   idea, suggestion, or feedback, you grant the Copyright Holder an unrestricted,
+   perpetual, worldwide, royalty-free right to use or implement similar concepts
+   in the Catalog without attribution, ownership claim, or compensation.
 
 4. TERMINATION
-   Any breach of Section 2 automatically terminates your rights under this
-   License. Upon termination, you must immediately cease all distribution and
-   public hosting of the Catalog and any derivative works.
+   Any breach of Section 2 automatically and immediately terminates all rights
+   granted under this License. Upon termination, you must immediately delete
+   all copies of the Catalog and cease all hosting or distribution.
 
 5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
-   THE CATALOG IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
-   THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
-   ARISING FROM, OUT OF OR IN CONNECTION WITH THE CATALOG OR THE USE OR OTHER
-   DEALINGS IN THE CATALOG.
+   THE CATALOG AND ALL REFERENCED PLUGINS ARE PROVIDED "AS IS" AND "AS
+   AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, TITLE, AND NON-INFRINGEMENT. YOU ADD THIS REPOSITORY AND INSTALL
+   ANY REFERENCED PLUGINS ENTIRELY AT YOUR OWN RISK. THE COPYRIGHT HOLDER
+   ASSUMES NO RESPONSIBILITY OR LIABILITY FOR ANY DATA LOSS, CORRUPTION,
+   SILO SERVER INSTABILITY, SYSTEM DOWNTIME, OR ANY DIRECT, INDIRECT,
+   INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING FROM OR
+   RELATING TO THE USE OF OR INABILITY TO USE THE CATALOG OR ITS PLUGINS.

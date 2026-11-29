@@ -27,12 +27,12 @@ https://raw.githubusercontent.com/spaceabovethetrees/silo-plugins/main/repositor
 
 ## Transparency & Support
 
-* **Pre-Release Software:** These are community-developed plugins built for Silo Server (which is currently pre-release software). Always maintain regular backups and use plugins at your own risk.
-* **Source-Available:** Plugin source code is publicly available for inspection in each linked repository under its respective license.
-* **Bug Reports & Feature Requests:** Please submit feedback through the built-in reporting tool inside the respective plugin UI or open an issue in the plugin's GitHub repository.
+* **Third-Party Community Plugins:** Plugins listed here are independent third-party/community plugins for Silo Server (not official or verified by Silo) and are built for pre-release software. Always maintain regular backups and install and use plugins entirely at your own risk.
+* **Solo-Developed & Source-Available:** This catalog is maintained exclusively by `spaceabovethetrees` as a solo developer under the [SpaceAboveTheTrees Silo Plugins Source-Available License (v1.0)](LICENSE). The repository is public for full security and transparency verification; public forks, derivative catalogs, and Pull Requests are not permitted or accepted.
+* **Bug Reports & Feature Requests:** Bug reports and feature requests are welcome exclusively via **GitHub Issues** (or the built-in reporting tool inside the respective plugin UI).
 
 ---
 
 ## License
 
-Catalog scripts and metadata are released under the [SpaceAboveTheTrees Silo Plugins Source-Available License (v1.0)](LICENSE). Individual plugins are licensed under their respective repository licenses.
+Catalog scripts, metadata, and assets are governed by the [SpaceAboveTheTrees Silo Plugins Source-Available License (v1.0)](LICENSE). Public forks, derivative catalogs, modifications, redistribution, and Pull Requests are not permitted. Individual plugins are licensed under their respective repository licenses.
