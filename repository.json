@@ -2,22 +2,22 @@
   "plugins": [
     {
       "manifest": {
-        "plugin_id": "community.mdblist-sync",
-        "version": "1.1.0",
-        "checksum": "8be328e462b0de583740d027a8151ff829a3375f6b821301a2d7181814a8ae57",
+        "plugin_id": "community.nexus",
+        "version": "1.2.0",
+        "checksum": "bf401713f3d968d2eb047349f9da3aa0fb69bed548567cdb04452a20454b21f1",
         "silo_api_version": "v1",
         "presentation": {
-          "display_name": "MDBList Nexus",
-          "summary": "Keep your private and unlisted MDBList lists (Static, Dynamic, AI, Feed, Liked, External & Official) plus Watchlist in sync with Silo Collections \u2014 with public search & explore.",
-          "description_markdown": "**MDBList Nexus** synchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n### Built Exclusively for MDBList Patrons / Supporters\nThis plugin requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) \u2014 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n### Key Features\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Ordering:** Map lists across **Movies** and **TV Shows** libraries, optionally mirror MDBList rank order (up to Silo's 200-item ordering limit), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 7-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of MDBList Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data \u2014 use at your own risk.*",
-          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key** (from **Admin \u2192 Sign-In & Security \u2192 API Keys**) below.\n2. Open **MDBList Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default \u2014 you can choose a more frequent schedule directly inside the plugin under **Tasks**.",
-          "homepage_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
-          "source_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
-          "support_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/issues",
-          "changelog_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases",
+          "display_name": "Nexus",
+          "summary": "Sync & Automate for Silo Server \u2014 synchronize private, unlisted, and public MDBList lists and Watchlist into Silo Collections with unified search & explore.",
+          "description_markdown": "**Nexus** \u2014 *Sync & Automate for Silo Server*.\n\nSynchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe MDBList sync module requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) \u2014 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Ordering:** Map lists across **Movies** and **TV Shows** libraries, optionally mirror MDBList rank order (up to Silo's 200-item ordering limit), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 7-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data \u2014 use at your own risk.*",
+          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key** (from **Admin \u2192 Sign-In & Security \u2192 API Keys**) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default \u2014 you can choose a more frequent schedule directly inside **Nexus** under **Tasks**.",
+          "homepage_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
+          "source_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
+          "support_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/issues",
+          "changelog_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases",
           "publisher_name": "spaceabovethetrees",
           "publisher_url": "https://github.com/spaceabovethetrees",
-          "license_spdx": "MDBList Nexus Source-Available License (v1.0)"
+          "license_spdx": "Nexus Source-Available License (v1.0)"
         },
         "capabilities": [
           {
@@ -35,7 +35,7 @@
           {
             "type": "http_routes.v1",
             "id": "web-ui",
-            "display_name": "MDBList Nexus Page",
+            "display_name": "Nexus Page",
             "description": "Administrator page for managing private and public MDBList collection sync."
           },
           {
@@ -83,7 +83,7 @@
             "path": "/",
             "access": "admin",
             "navigable": true,
-            "navigation_label": "MDBList Nexus",
+            "navigation_label": "Nexus",
             "navigation_kind": "admin"
           },
           {
@@ -223,23 +223,23 @@
         ],
         "category": "Collections"
       },
-      "repo_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
+      "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases/download/v1.1.0/mdblist-nexus-darwin-arm64",
-          "checksum": "40780f68ec6c29198fd081e8afb672f5b3faa896f3c09cdefc6b1fc9774a01b9"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.2.0/nexus-darwin-arm64",
+          "checksum": "6d58c83ac71f5ae13f36a1babed4fd441325397715ba274960b2ca6cb116c523"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases/download/v1.1.0/mdblist-nexus-linux-amd64",
-          "checksum": "8be328e462b0de583740d027a8151ff829a3375f6b821301a2d7181814a8ae57"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.2.0/nexus-linux-amd64",
+          "checksum": "bf401713f3d968d2eb047349f9da3aa0fb69bed548567cdb04452a20454b21f1"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases/download/v1.1.0/mdblist-nexus-linux-arm64",
-          "checksum": "47d55bddb893c681d050bd25b20c33856bce1fb966177be384db3040cf600149"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.2.0/nexus-linux-arm64",
+          "checksum": "2f8e3cfcfcf6c94aa2518ee1f8be4b5698ba44a10d5e7a408017e7130fa9a092"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus/releases/download/v1.1.0/mdblist-nexus-windows-amd64.exe",
-          "checksum": "7428d6892faad63400eb3b856cbecf5fbc810e47c85e9d9b006dbc1225338aa1"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.2.0/nexus-windows-amd64.exe",
+          "checksum": "679a5b719fa6b2ed65fbf6bf1e9e6b541b5174cb7f8d1464d09e2f9d961bb66c"
         }
       }
     }

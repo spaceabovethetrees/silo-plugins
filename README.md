@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/spaceabovethetrees/silo-plugins/main/repositor
 
 | Plugin | ID | Category | Platforms | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **[MDBList Nexus](https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus)** | `community.mdblist-sync` | Collections | `linux/amd64`, `linux/arm64`, `darwin/arm64`, `windows/amd64` | Synchronizes private, unlisted, and public MDBList lists (`Dynamic`, `AI`, `Static`, `Feed`, `Liked`, `External`, and Official lists) plus Watchlist into dedicated Silo collections, with unified public search & explore. Requires an active MDBList Patron/Supporter tier (`Basic`, `Standard`, `Plus`, or `VIP`). |
+| **[Nexus](https://github.com/spaceabovethetrees/nexus-silo-plugin)** | `community.nexus` | Collections | `linux/amd64`, `linux/arm64`, `darwin/arm64`, `windows/amd64` | Sync & Automate for Silo Server — synchronizes private, unlisted, and public MDBList lists (Dynamic, AI, Static, Feed, Liked, External, and Official lists) plus Watchlist into dedicated Silo collections, with unified public search & explore. Requires an active MDBList Patron/Supporter tier (Basic, Standard, Plus, or VIP). |
 
 ---
 
@@ -35,4 +35,4 @@ https://raw.githubusercontent.com/spaceabovethetrees/silo-plugins/main/repositor
 
 ## License
 
-Catalog scripts and metadata are released under the [MIT License](LICENSE). Individual plugins are licensed under their respective repository licenses.
+Catalog scripts and metadata are released under the [SpaceAboveTheTrees Silo Plugins Source-Available License (v1.0)](LICENSE). Individual plugins are licensed under their respective repository licenses.
