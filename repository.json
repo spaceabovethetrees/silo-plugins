@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.3.0-beta.6",
-        "checksum": "c665f258d29cc7280fa3f6033770558913be717329a68ddbf9e755217d4774e2",
+        "version": "1.3.0-beta.7",
+        "checksum": "81576b028c2c3b819de35a04893e533e83f37c7089704b567edae39361b1d211",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -267,6 +267,14 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "credentials-validate",
+                  "method": "POST",
+                  "path": "/api/credentials/validate",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -281,31 +289,63 @@
         ],
         "global_config_schema": [
           {
-            "key": "settings",
-            "title": "MDBList & Silo API Credentials",
-            "description": "Credentials used to read your private MDBList lists and manage collections in Silo.",
-            "json_schema": "{\"type\":\"object\",\"required\":[\"mdblist_api_key\",\"silo_api_key\"],\"properties\":{\"mdblist_api_key\":{\"type\":\"string\",\"minLength\":1},\"silo_api_key\":{\"type\":\"string\",\"minLength\":1}},\"additionalProperties\":false}",
+            "key": "mdblist_settings",
+            "title": "MDBList API Key (Required)",
+            "description": "Personal API key from mdblist.com/preferences/#api used to read your MDBList lists, Watchlist, and Supporter status.",
+            "json_schema": "{\"type\":\"object\",\"required\":[\"mdblist_api_key\"],\"properties\":{\"mdblist_api_key\":{\"type\":\"string\",\"minLength\":1}},\"additionalProperties\":false}",
             "required": true,
             "admin_form": {
               "fields": [
                 {
                   "key": "mdblist_api_key",
-                  "label": "MDBList API Key",
+                  "label": "MDBList API Key (Required)",
                   "description": "Personal API key from mdblist.com/preferences/#api.",
                   "control": 3,
                   "required": true,
                   "secret": true
-                },
+                }
+              ],
+              "submit_label": "Save MDBList API Key"
+            }
+          },
+          {
+            "key": "silo_settings",
+            "title": "Silo Admin API Key (Required)",
+            "description": "Administrator API key created in Admin → Sign-In & Security → API Keys used to manage collections in Silo.",
+            "json_schema": "{\"type\":\"object\",\"required\":[\"silo_api_key\"],\"properties\":{\"silo_api_key\":{\"type\":\"string\",\"minLength\":1}},\"additionalProperties\":false}",
+            "required": true,
+            "admin_form": {
+              "fields": [
                 {
                   "key": "silo_api_key",
-                  "label": "Silo Admin API Key",
+                  "label": "Silo Admin API Key (Required)",
                   "description": "Administrator API key created in Admin → Sign-In & Security → API Keys.",
                   "control": 3,
                   "required": true,
                   "secret": true
                 }
               ],
-              "submit_label": "Save credentials"
+              "submit_label": "Save Silo API Key"
+            }
+          },
+          {
+            "key": "tmdb_settings",
+            "title": "TMDB API Key (Optional)",
+            "description": "Optional short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api for official textless collection covers and HD widescreen backdrops.",
+            "json_schema": "{\"type\":\"object\",\"properties\":{\"tmdb_api_key\":{\"type\":\"string\"}},\"additionalProperties\":false}",
+            "required": false,
+            "admin_form": {
+              "fields": [
+                {
+                  "key": "tmdb_api_key",
+                  "label": "TMDB API Key (Optional)",
+                  "description": "Short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api. Used to fetch official textless covers for Poster Designer and HD widescreen backdrops for the Nexus GUI.",
+                  "control": 3,
+                  "required": false,
+                  "secret": true
+                }
+              ],
+              "submit_label": "Save TMDB API Key"
             }
           }
         ],
@@ -538,6 +578,14 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "credentials-validate",
+            "method": "POST",
+            "path": "/api/credentials/validate",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -563,20 +611,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.6/nexus-darwin-arm64",
-          "checksum": "1d1ebcec6f1c29f318764cedbb3f850ccc9f8f70d6b01aee1beed6ab5f165164"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.7/nexus-darwin-arm64",
+          "checksum": "936c41bbbc90d3ceb8ee7fb1384d09bb21899407c8067494c871efe458963a89"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.6/nexus-linux-amd64",
-          "checksum": "c665f258d29cc7280fa3f6033770558913be717329a68ddbf9e755217d4774e2"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.7/nexus-linux-amd64",
+          "checksum": "81576b028c2c3b819de35a04893e533e83f37c7089704b567edae39361b1d211"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.6/nexus-linux-arm64",
-          "checksum": "dd78dff69a807fd02fcce2726fce783dd9b30c7a571135175dd5d451aa855200"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.7/nexus-linux-arm64",
+          "checksum": "8ce5e3b035870feb8db4e375e72d09ac8ff477c4f0ae0f76a218bc245910031c"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.6/nexus-windows-amd64.exe",
-          "checksum": "cc365a225eb9aa1f1eecf860f367fbbc74a04f836d0a8a2240493ac5ccd6090c"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.7/nexus-windows-amd64.exe",
+          "checksum": "f3a7b1371d0d5c33a4241adbdb3ef9ed60a884d5f2ba96c08b3f52ebe2c2c879"
         }
       }
     }
