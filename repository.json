@@ -3,14 +3,14 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.3.0-beta.4",
-        "checksum": "0f4aee053aeb882ad3117a75faa6b672a29cc3fe0e1e117296b2474feb9531f5",
+        "version": "1.3.0-beta.5",
+        "checksum": "b794966a029f00301dc0323f2116fae07f0ea451abaa489a14934aa21fd83d21",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
           "summary": "Sync & Automate for Silo Server — synchronize private, unlisted, and public MDBList lists and Watchlist into Silo Collections with unified search & explore.",
           "description_markdown": "**Nexus** — *Sync & Automate for Silo Server*.\n\nSynchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe MDBList sync module requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Ordering:** Map lists across **Movies** and **TV Shows** libraries, optionally mirror MDBList rank order (up to Silo's 200-item ordering limit), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 7-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
-          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key** (from **Admin → Sign-In & Security → API Keys**) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default — you can choose a more frequent schedule directly inside **Nexus** under **Tasks**.",
+          "setup_markdown": "1. Enter your **MDBList API Key** (from `mdblist.com/preferences/#api`), **Silo Admin API Key** (from **Admin → Sign-In & Security → API Keys**), and optionally your **TMDB API Key** (short v3 API Key from `themoviedb.org/settings/api` for textless collection covers and HD widescreen backdrops) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **24 hours** by default — you can choose a more frequent schedule directly inside **Nexus** under **Tasks**.",
           "homepage_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
           "source_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
           "support_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/issues",
@@ -221,12 +221,36 @@
                   "static_asset": false
                 },
                 {
+                  "id": "poster-emojis-get",
+                  "method": "GET",
+                  "path": "/api/poster/emojis",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "poster-emoji-get",
                   "method": "GET",
                   "path": "/api/poster/emoji",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": true
+                },
+                {
+                  "id": "tmdb-settings-put",
+                  "method": "PUT",
+                  "path": "/api/tmdb/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "tmdb-backdrops-refresh-post",
+                  "method": "POST",
+                  "path": "/api/tmdb/backdrops/refresh",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -452,12 +476,36 @@
             "static_asset": false
           },
           {
+            "id": "poster-emojis-get",
+            "method": "GET",
+            "path": "/api/poster/emojis",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "poster-emoji-get",
             "method": "GET",
             "path": "/api/poster/emoji",
             "access": "admin",
             "navigable": false,
             "static_asset": true
+          },
+          {
+            "id": "tmdb-settings-put",
+            "method": "PUT",
+            "path": "/api/tmdb/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "tmdb-backdrops-refresh-post",
+            "method": "POST",
+            "path": "/api/tmdb/backdrops/refresh",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -483,20 +531,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.4/nexus-darwin-arm64",
-          "checksum": "f82bc3fbda8c4ecd8d4bb02570bd15b02e7131ebbb8ed17cec569c3c12aa68b2"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.5/nexus-darwin-arm64",
+          "checksum": "c99169f704df94fa94a479dd6548912c467fd4b82d0fbf2600b733f36be53683"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.4/nexus-linux-amd64",
-          "checksum": "0f4aee053aeb882ad3117a75faa6b672a29cc3fe0e1e117296b2474feb9531f5"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.5/nexus-linux-amd64",
+          "checksum": "b794966a029f00301dc0323f2116fae07f0ea451abaa489a14934aa21fd83d21"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.4/nexus-linux-arm64",
-          "checksum": "c710792cd36ecbcd0b6a8fd5af95570b3d04b11737ca2657cb98db59ead2081e"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.5/nexus-linux-arm64",
+          "checksum": "627652a15c1fdb7288045abd77806886183155656b02d842ad52dc5f28d03515"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.4/nexus-windows-amd64.exe",
-          "checksum": "0ff9a491a8c23ffa7bdaff6ca4666d0fd3af0ee962fa0df1ae496e867235cd14"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.3.0-beta.5/nexus-windows-amd64.exe",
+          "checksum": "20e41840dc65d3d2e8cd1a66d1f197065898102f5220f9db20db43a882f25cbf"
         }
       }
     }
