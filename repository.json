@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.4.0-beta.4",
-        "checksum": "addfcb768710d95c3603ca04ae70a7a1377a1fb94288961dfafd327b624f7a06",
+        "version": "1.4.0-beta.5",
+        "checksum": "16952aa3675e6cfe468dc5299cd9dd73f63a6148b4bd8560c63fd8352e6bef96",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -316,6 +316,22 @@
                   "id": "automate-run-post",
                   "method": "POST",
                   "path": "/api/automate/run",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-lists-get",
+                  "method": "GET",
+                  "path": "/api/automate/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-lists-post",
+                  "method": "POST",
+                  "path": "/api/automate/lists/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -686,6 +702,22 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "automate-lists-get",
+            "method": "GET",
+            "path": "/api/automate/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-lists-post",
+            "method": "POST",
+            "path": "/api/automate/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -711,20 +743,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.4/nexus-darwin-arm64",
-          "checksum": "e967893e047c6cf92c74b6c5f7509c639120198833113ff597549b885f7fe406"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.5/nexus-darwin-arm64",
+          "checksum": "7efa36bc25b4f674406dfdd9b42f0a183eeb6ea11b339cca8bb315118d324666"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.4/nexus-linux-amd64",
-          "checksum": "addfcb768710d95c3603ca04ae70a7a1377a1fb94288961dfafd327b624f7a06"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.5/nexus-linux-amd64",
+          "checksum": "16952aa3675e6cfe468dc5299cd9dd73f63a6148b4bd8560c63fd8352e6bef96"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.4/nexus-linux-arm64",
-          "checksum": "47586e3044055c776be276d0bf9f6270e52dc5c029dbdffb53b21b970020ffad"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.5/nexus-linux-arm64",
+          "checksum": "e4441f22d66de061c4f13bfe268c270b4352897d106d287b81c6b1571fc1ed2f"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.4/nexus-windows-amd64.exe",
-          "checksum": "8edb7b5aa3378d449146c66f18f18cbc5ae17a79de0558f6bff6a483b3b38c60"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.4.0-beta.5/nexus-windows-amd64.exe",
+          "checksum": "42545d7cf162f7f429578d47913bf52e3492ccc61d1fcabba6a71e89f2542601"
         }
       }
     }
