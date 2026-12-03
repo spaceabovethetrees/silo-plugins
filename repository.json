@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.5.0-beta.5",
-        "checksum": "618957a1d91e8a720ccabe634264e63a066b665c8aacf6f2a19847f6d5d87e24",
+        "version": "1.5.0-beta.6",
+        "checksum": "e0260c406444da894b23d50fdc742ad603649f09857c5d5c9fa5dd74abcf2b8d",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -185,6 +185,14 @@
                   "static_asset": false
                 },
                 {
+                  "id": "mdblist-open-get",
+                  "method": "GET",
+                  "path": "/api/mdblist/open",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "poster-preview-get",
                   "method": "GET",
                   "path": "/api/poster/preview",
@@ -316,6 +324,14 @@
                   "id": "automate-radarr-test",
                   "method": "POST",
                   "path": "/api/automate/radarr/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-radarr-profile",
+                  "method": "POST",
+                  "path": "/api/automate/radarr/profile",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -635,6 +651,14 @@
             "static_asset": false
           },
           {
+            "id": "mdblist-open-get",
+            "method": "GET",
+            "path": "/api/mdblist/open",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "poster-preview-get",
             "method": "GET",
             "path": "/api/poster/preview",
@@ -771,6 +795,14 @@
             "static_asset": false
           },
           {
+            "id": "automate-radarr-profile",
+            "method": "POST",
+            "path": "/api/automate/radarr/profile",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "automate-sonarr-test",
             "method": "POST",
             "path": "/api/automate/sonarr/test",
@@ -874,20 +906,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.5/nexus-darwin-arm64",
-          "checksum": "b249e7e075d410b55f9131a0ea490ccf9dc377b18a7ff068948b3588207b6de6"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.6/nexus-darwin-arm64",
+          "checksum": "2a939d3b364f30ff4f0487b375b2a7f2c85201fd90235bf2b393974edccdef5b"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.5/nexus-linux-amd64",
-          "checksum": "618957a1d91e8a720ccabe634264e63a066b665c8aacf6f2a19847f6d5d87e24"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.6/nexus-linux-amd64",
+          "checksum": "e0260c406444da894b23d50fdc742ad603649f09857c5d5c9fa5dd74abcf2b8d"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.5/nexus-linux-arm64",
-          "checksum": "ceddc92f30da1db7323897d2c6daedc25aedd90a5330695581978159c9f0e2bb"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.6/nexus-linux-arm64",
+          "checksum": "8f740aa608637de6867b5c41d700154ede294572cce773bb7c55b5f5d5e3608b"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.5/nexus-windows-amd64.exe",
-          "checksum": "b04ade30ea158d3edb3948035bf73b2bc955c5e553a83251604445b331469b51"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.6/nexus-windows-amd64.exe",
+          "checksum": "a56f1aef1cff276326eaee9a58e174af16a70c5c9d18a18ab2154e8809f258b2"
         }
       }
     }
