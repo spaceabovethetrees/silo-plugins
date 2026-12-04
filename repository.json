@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.5.0-beta.9",
-        "checksum": "d21f927b65d6b4251fcab6c65dd58d17f82ba7b66ddafdf3efbf3cbaf77dc8e3",
+        "version": "1.6.0-beta.1",
+        "checksum": "3307a54ddd9d1e58dcbe08355587164991b60e5528b75218df30d7881e5fca2e",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -420,6 +420,118 @@
                   "id": "automate-statistics-get",
                   "method": "GET",
                   "path": "/api/automate/statistics",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-logo-get",
+                  "method": "GET",
+                  "path": "/api/telegram/logo.png",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": true
+                },
+                {
+                  "id": "telegram-connect-post",
+                  "method": "POST",
+                  "path": "/api/telegram/connect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-disconnect-post",
+                  "method": "POST",
+                  "path": "/api/telegram/disconnect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-pairing-start-post",
+                  "method": "POST",
+                  "path": "/api/telegram/pairing/start",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-pairing-qr-get",
+                  "method": "GET",
+                  "path": "/api/telegram/pairing/qr.svg",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": true
+                },
+                {
+                  "id": "telegram-chats-delete",
+                  "method": "DELETE",
+                  "path": "/api/telegram/chats",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-test-post",
+                  "method": "POST",
+                  "path": "/api/telegram/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-config-put",
+                  "method": "PUT",
+                  "path": "/api/nexus-talk/config",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-presets-post",
+                  "method": "POST",
+                  "path": "/api/nexus-talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-presets-put",
+                  "method": "PUT",
+                  "path": "/api/nexus-talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-presets-delete",
+                  "method": "DELETE",
+                  "path": "/api/nexus-talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-presets-reorder-post",
+                  "method": "POST",
+                  "path": "/api/nexus-talk/presets/reorder",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-providers-get",
+                  "method": "GET",
+                  "path": "/api/nexus-talk/providers",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-sync-post",
+                  "method": "POST",
+                  "path": "/api/nexus-talk/sync",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -897,6 +1009,118 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "telegram-logo-get",
+            "method": "GET",
+            "path": "/api/telegram/logo.png",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": true
+          },
+          {
+            "id": "telegram-connect-post",
+            "method": "POST",
+            "path": "/api/telegram/connect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "telegram-disconnect-post",
+            "method": "POST",
+            "path": "/api/telegram/disconnect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "telegram-pairing-start-post",
+            "method": "POST",
+            "path": "/api/telegram/pairing/start",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "telegram-pairing-qr-get",
+            "method": "GET",
+            "path": "/api/telegram/pairing/qr.svg",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": true
+          },
+          {
+            "id": "telegram-chats-delete",
+            "method": "DELETE",
+            "path": "/api/telegram/chats",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "telegram-test-post",
+            "method": "POST",
+            "path": "/api/telegram/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-config-put",
+            "method": "PUT",
+            "path": "/api/nexus-talk/config",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-presets-post",
+            "method": "POST",
+            "path": "/api/nexus-talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-presets-put",
+            "method": "PUT",
+            "path": "/api/nexus-talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-presets-delete",
+            "method": "DELETE",
+            "path": "/api/nexus-talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-presets-reorder-post",
+            "method": "POST",
+            "path": "/api/nexus-talk/presets/reorder",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-providers-get",
+            "method": "GET",
+            "path": "/api/nexus-talk/providers",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-sync-post",
+            "method": "POST",
+            "path": "/api/nexus-talk/sync",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -922,20 +1146,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.9/nexus-darwin-arm64",
-          "checksum": "ad40165b32acf584979df5f54bae78b57f63818d40b4787bd4f4202766ddb6b5"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.1/nexus-darwin-arm64",
+          "checksum": "a654b070f5d04f3ea01667e68c2f892530a316d827aa9a6e7e39a9c1126a8364"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.9/nexus-linux-amd64",
-          "checksum": "d21f927b65d6b4251fcab6c65dd58d17f82ba7b66ddafdf3efbf3cbaf77dc8e3"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.1/nexus-linux-amd64",
+          "checksum": "3307a54ddd9d1e58dcbe08355587164991b60e5528b75218df30d7881e5fca2e"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.9/nexus-linux-arm64",
-          "checksum": "908e762cfb9e68a804feeec375bfb6c9301b3ea07ce23dc3fc2a480291adc401"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.1/nexus-linux-arm64",
+          "checksum": "5982abe17eb8212ec8e68c21bbc6d86200a56ff46a29bd934d096a911d9985e0"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.5.0-beta.9/nexus-windows-amd64.exe",
-          "checksum": "70cf95ea9ef321328103dd2f325dcc043df23edca8cad5d868d2c29b83aabc24"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.1/nexus-windows-amd64.exe",
+          "checksum": "6293b91cdcf7e709652884a87dc6d421e11840c974f02b1a6e7b51d94b131e89"
         }
       }
     }
