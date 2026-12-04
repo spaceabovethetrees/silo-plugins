@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.6.0-beta.2",
-        "checksum": "4551fccadb6f7f793f72d32ec95504225d841fc6ddc26f4f2632686623e447fa",
+        "version": "1.6.0-beta.3",
+        "checksum": "24e4e234b4957c95f629cea3d7927101e5971b6cb853ddf2b07d61b9163bb741",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -425,12 +425,20 @@
                   "static_asset": false
                 },
                 {
-                  "id": "telegram-logo-get",
+                  "id": "telegram-logo-png-get",
                   "method": "GET",
                   "path": "/api/telegram/logo.png",
                   "access": "admin",
                   "navigable": false,
-                  "static_asset": true
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-logo-get",
+                  "method": "GET",
+                  "path": "/api/telegram/logo",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 },
                 {
                   "id": "telegram-connect-post",
@@ -462,7 +470,15 @@
                   "path": "/api/telegram/pairing/qr.svg",
                   "access": "admin",
                   "navigable": false,
-                  "static_asset": true
+                  "static_asset": false
+                },
+                {
+                  "id": "telegram-qr-get",
+                  "method": "GET",
+                  "path": "/api/telegram/qr",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 },
                 {
                   "id": "telegram-chats-delete",
@@ -1011,12 +1027,20 @@
             "static_asset": false
           },
           {
-            "id": "telegram-logo-get",
+            "id": "telegram-logo-png-get",
             "method": "GET",
             "path": "/api/telegram/logo.png",
             "access": "admin",
             "navigable": false,
-            "static_asset": true
+            "static_asset": false
+          },
+          {
+            "id": "telegram-logo-get",
+            "method": "GET",
+            "path": "/api/telegram/logo",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           },
           {
             "id": "telegram-connect-post",
@@ -1048,7 +1072,15 @@
             "path": "/api/telegram/pairing/qr.svg",
             "access": "admin",
             "navigable": false,
-            "static_asset": true
+            "static_asset": false
+          },
+          {
+            "id": "telegram-qr-get",
+            "method": "GET",
+            "path": "/api/telegram/qr",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           },
           {
             "id": "telegram-chats-delete",
@@ -1146,20 +1178,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.2/nexus-darwin-arm64",
-          "checksum": "e2104fa7fa1339689b0d81170d937353d14ddf7a1eebadd2adee1fb324569fd6"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-darwin-arm64",
+          "checksum": "c58ecc2b46b96cfb697d83dd2062e0681b05872a0ddc80539663abaa0c654cde"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.2/nexus-linux-amd64",
-          "checksum": "4551fccadb6f7f793f72d32ec95504225d841fc6ddc26f4f2632686623e447fa"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-linux-amd64",
+          "checksum": "24e4e234b4957c95f629cea3d7927101e5971b6cb853ddf2b07d61b9163bb741"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.2/nexus-linux-arm64",
-          "checksum": "3802c8775e717036052b8abfc368175438b6a7369a323a1fe7514eab24190b9f"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-linux-arm64",
+          "checksum": "a152924003b0d3b0b2532767acdc81ed7228361007ff66bed54b01a9d5d0e1e6"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.2/nexus-windows-amd64.exe",
-          "checksum": "713a60278123cdbede3441d7b3354fcf405059b9e8497286acb79086a68d98c1"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-windows-amd64.exe",
+          "checksum": "8cf462b99c5a590d3e0dfbc64ef127090c219410bd0b0c73cceb84b9afc7fb54"
         }
       }
     }
