@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.6.0-beta.3",
-        "checksum": "24e4e234b4957c95f629cea3d7927101e5971b6cb853ddf2b07d61b9163bb741",
+        "version": "1.6.0-beta.4",
+        "checksum": "ec149b52a96ac4c1a7a61469e0bea2b8f53f1b99e13e7d43733b804eb7246c9b",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -35,20 +35,6 @@
                   "navigable": true,
                   "navigation_label": "Nexus",
                   "navigation_kind": "admin"
-                },
-                {
-                  "id": "styles-css",
-                  "method": "GET",
-                  "path": "/styles.css",
-                  "access": "admin",
-                  "static_asset": true
-                },
-                {
-                  "id": "app-js",
-                  "method": "GET",
-                  "path": "/app.js",
-                  "access": "admin",
-                  "static_asset": true
                 },
                 {
                   "id": "state",
@@ -639,20 +625,6 @@
             "navigation_kind": "admin"
           },
           {
-            "id": "styles-css",
-            "method": "GET",
-            "path": "/styles.css",
-            "access": "admin",
-            "static_asset": true
-          },
-          {
-            "id": "app-js",
-            "method": "GET",
-            "path": "/app.js",
-            "access": "admin",
-            "static_asset": true
-          },
-          {
             "id": "state",
             "method": "GET",
             "path": "/api/state",
@@ -1178,20 +1150,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-darwin-arm64",
-          "checksum": "c58ecc2b46b96cfb697d83dd2062e0681b05872a0ddc80539663abaa0c654cde"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-darwin-arm64",
+          "checksum": "fce08ed4512d53e5936983322c70a548072142e08bfa38b6bc0e78692f88f8c1"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-linux-amd64",
-          "checksum": "24e4e234b4957c95f629cea3d7927101e5971b6cb853ddf2b07d61b9163bb741"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-linux-amd64",
+          "checksum": "ec149b52a96ac4c1a7a61469e0bea2b8f53f1b99e13e7d43733b804eb7246c9b"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-linux-arm64",
-          "checksum": "a152924003b0d3b0b2532767acdc81ed7228361007ff66bed54b01a9d5d0e1e6"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-linux-arm64",
+          "checksum": "e54ec9dc8e60a9114693b20ff7491d93cd0b6a9cb176637fa447e6a4b4461cfb"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.3/nexus-windows-amd64.exe",
-          "checksum": "8cf462b99c5a590d3e0dfbc64ef127090c219410bd0b0c73cceb84b9afc7fb54"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-windows-amd64.exe",
+          "checksum": "b9c0b913f9fdc6b898fac395907d29bb5ae998b0c04c7c715ac77db493e3e8f3"
         }
       }
     }
