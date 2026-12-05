@@ -3,13 +3,13 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.6.0-beta.4",
-        "checksum": "ec149b52a96ac4c1a7a61469e0bea2b8f53f1b99e13e7d43733b804eb7246c9b",
+        "version": "1.6.0-beta.5",
+        "checksum": "0e5d92eba18804e05501fa0c2a9628a4a15494da3a17c4df58e6e9333da69b60",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
-          "summary": "Sync & Automate for Silo Server — synchronize private, unlisted, and public MDBList lists and Watchlist into Silo Collections with unified search & explore.",
-          "description_markdown": "**Nexus** — *Sync & Automate for Silo Server*.\n\nSynchronizes your MDBList account into dedicated Silo collections without ever modifying unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe MDBList sync module requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Complete List & Watchlist Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Unified Discovery Engine & Remote Control:** Search public lists, official lists, franchises, and creators across our unified discovery index with phonetic/fuzzy matching, browse Top & Curated lists, and Like/Unlike directly from Silo.\n- **Per-Library Mapping & Full-Collection Sorting:** Map lists across **Movies** and **TV Shows** libraries, choose from 21 per-list sort orders across movies and TV shows (including full 200+ title ordering), and hide collections with 0 local matches.\n- **Flexible Automation & 37 Languages:** Scheduled + event-driven auto-sync, localized across all 37 Silo languages, with 14-day diagnostic logs and anonymized GitHub issue reporting.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
+          "summary": "Automate for Silo — synchronize MDBList & Watchlist into Silo Collections, automate requests with Radarr, control via Telegram Nexus Talk, and craft custom Nexus Posters.",
+          "description_markdown": "**Nexus** — *Automate for Silo*.\n\nSynchronizes your MDBList account into dedicated Silo collections, automates movie requests and watched cleanup via Radarr, lets household members request and manage titles from Telegram (**Nexus Talk**), and renders custom collection posters (**Nexus Poster**) without ever touching unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe **Nexus Sync** module uses MDBList, which requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Nexus Sync:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Nexus Automate & Discovery:** Search public lists, official lists, franchises, and creators, and automate Radarr downloads + watched cleanup safely on `nexus-automate` tagged items.\n- **Nexus Talk & Nexus Poster:** Request titles directly from Telegram and generate offline pure-Go collection artwork across 37 Silo languages, backed by the embedded SQLite `nexus.db` event ledger.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
           "setup_markdown": "1. Enter your **MDBList API Key (Required)** (from `mdblist.com/preferences/#api`), **Silo Admin API Key (Required)** (from **Admin → Sign-In & Security → API Keys**), and **TMDB API Key (Optional)** (short v3 API Key from `themoviedb.org/settings/api` for textless collection covers and HD widescreen backdrops) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **hour** by default — you can customize the schedule directly inside **Nexus** under **Settings → Scheduler**.",
           "homepage_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
           "source_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
@@ -363,14 +363,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-lists-post",
-                  "method": "POST",
-                  "path": "/api/automate/lists/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "automate-silo-profiles-get",
                   "method": "GET",
                   "path": "/api/automate/silo-profiles",
@@ -382,14 +374,6 @@
                   "id": "automate-watchdog-run-post",
                   "method": "POST",
                   "path": "/api/automate/watchdog/run",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-lab-post",
-                  "method": "POST",
-                  "path": "/api/automate/lab/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -537,6 +521,30 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "events-get",
+                  "method": "GET",
+                  "path": "/api/events",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "statistics-get",
+                  "method": "GET",
+                  "path": "/api/statistics",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "audit-log-get",
+                  "method": "GET",
+                  "path": "/api/audit-log",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -604,7 +612,7 @@
                 {
                   "key": "tmdb_api_key",
                   "label": "TMDB API Key (Optional)",
-                  "description": "Short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api. Used to fetch official textless covers for Poster Designer and HD widescreen backdrops for the Nexus GUI.",
+                  "description": "Short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api. Used to fetch official textless covers for Nexus Poster and HD widescreen backdrops for the Nexus GUI.",
                   "control": 3,
                   "required": false,
                   "secret": true
@@ -951,14 +959,6 @@
             "static_asset": false
           },
           {
-            "id": "automate-lists-post",
-            "method": "POST",
-            "path": "/api/automate/lists/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "automate-silo-profiles-get",
             "method": "GET",
             "path": "/api/automate/silo-profiles",
@@ -970,14 +970,6 @@
             "id": "automate-watchdog-run-post",
             "method": "POST",
             "path": "/api/automate/watchdog/run",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-lab-post",
-            "method": "POST",
-            "path": "/api/automate/lab/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1125,6 +1117,30 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "events-get",
+            "method": "GET",
+            "path": "/api/events",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "statistics-get",
+            "method": "GET",
+            "path": "/api/statistics",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "audit-log-get",
+            "method": "GET",
+            "path": "/api/audit-log",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -1150,20 +1166,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-darwin-arm64",
-          "checksum": "fce08ed4512d53e5936983322c70a548072142e08bfa38b6bc0e78692f88f8c1"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.5/nexus-darwin-arm64",
+          "checksum": "3160bc72f40a88df0970017c5c35d5aefeda86493ed987004bc9f5b6a368d1b6"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-linux-amd64",
-          "checksum": "ec149b52a96ac4c1a7a61469e0bea2b8f53f1b99e13e7d43733b804eb7246c9b"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.5/nexus-linux-amd64",
+          "checksum": "0e5d92eba18804e05501fa0c2a9628a4a15494da3a17c4df58e6e9333da69b60"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-linux-arm64",
-          "checksum": "e54ec9dc8e60a9114693b20ff7491d93cd0b6a9cb176637fa447e6a4b4461cfb"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.5/nexus-linux-arm64",
+          "checksum": "c559ae1b925b6934d2484988c080a4cbc021eed80309449c6a72e59da85f579b"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.4/nexus-windows-amd64.exe",
-          "checksum": "b9c0b913f9fdc6b898fac395907d29bb5ae998b0c04c7c715ac77db493e3e8f3"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.6.0-beta.5/nexus-windows-amd64.exe",
+          "checksum": "7800d90c7a529fca14b6456dcbcbe9a45e766926b5ebc3737ea4abb71f10481b"
         }
       }
     }
