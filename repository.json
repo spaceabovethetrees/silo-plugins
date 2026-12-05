@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.7.0-beta.1",
-        "checksum": "e1f0a78e592d5cd0a98a59d0b63fced096a4d56bfb60745b60f7720e6d4c13e5",
+        "version": "1.7.0-beta.2",
+        "checksum": "e2941184937b401292610f1ae076a9e98dcf69e0a6d862a143a24ec51183a771",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -331,6 +331,14 @@
                   "static_asset": false
                 },
                 {
+                  "id": "automate-sabnzbd-test",
+                  "method": "POST",
+                  "path": "/api/automate/sabnzbd/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "automate-rule-put",
                   "method": "PUT",
                   "path": "/api/automate/rule",
@@ -350,6 +358,30 @@
                   "id": "automate-jobs-forecast-get",
                   "method": "GET",
                   "path": "/api/automate/jobs/forecast",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-jobs-reorder-post",
+                  "method": "POST",
+                  "path": "/api/automate/jobs/reorder",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-jobs-run-post",
+                  "method": "POST",
+                  "path": "/api/automate/jobs/run",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-quarantine-clear-post",
+                  "method": "POST",
+                  "path": "/api/automate/quarantine/clear",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -951,6 +983,14 @@
             "static_asset": false
           },
           {
+            "id": "automate-sabnzbd-test",
+            "method": "POST",
+            "path": "/api/automate/sabnzbd/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "automate-rule-put",
             "method": "PUT",
             "path": "/api/automate/rule",
@@ -970,6 +1010,30 @@
             "id": "automate-jobs-forecast-get",
             "method": "GET",
             "path": "/api/automate/jobs/forecast",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-jobs-reorder-post",
+            "method": "POST",
+            "path": "/api/automate/jobs/reorder",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-jobs-run-post",
+            "method": "POST",
+            "path": "/api/automate/jobs/run",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-quarantine-clear-post",
+            "method": "POST",
+            "path": "/api/automate/quarantine/clear",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1214,20 +1278,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.1/nexus-darwin-arm64",
-          "checksum": "8209bea96743120e6a565c75828b4067e9c59da63f3a4bf56bbd10018e067d5e"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-darwin-arm64",
+          "checksum": "b90712832aeccf4e2d7a0be2472659259b0465b55f0aaea4d45beb7aef719d4d"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.1/nexus-linux-amd64",
-          "checksum": "e1f0a78e592d5cd0a98a59d0b63fced096a4d56bfb60745b60f7720e6d4c13e5"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-linux-amd64",
+          "checksum": "e2941184937b401292610f1ae076a9e98dcf69e0a6d862a143a24ec51183a771"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.1/nexus-linux-arm64",
-          "checksum": "7c8e6ce357f83efbe8465246501ab6b7933dee0d25905fa5a1f8538928eef17f"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-linux-arm64",
+          "checksum": "d01f1a63a76ea82c81e71024f3b5bb6633bfa9c8898d6fc023a837dde6655252"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.1/nexus-windows-amd64.exe",
-          "checksum": "f528571d4b63b9de14b7234d0f14b15ef21535b784477cac3e1e0127a36e0f10"
+          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-windows-amd64.exe",
+          "checksum": "6a04a0ce260d69b0f0cbbd648bc94c544e221b089b9e55fcfea9d63312e81d82"
         }
       }
     }
