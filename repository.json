@@ -3,14 +3,14 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.7.0-beta.2",
-        "checksum": "e2941184937b401292610f1ae076a9e98dcf69e0a6d862a143a24ec51183a771",
+        "version": "1.7.0-beta.3",
+        "checksum": "0992fcf8bc5efe3ca5d7d894c9bff60f35efb7b4f8ef50813086758511a51aeb",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
           "summary": "Automate for Silo — synchronize MDBList & Watchlist into Silo Collections, automate requests with Radarr, control via Telegram Nexus Talk, and craft custom Nexus Posters.",
           "description_markdown": "**Nexus** — *Automate for Silo*.\n\nSynchronizes your MDBList account into dedicated Silo collections, automates movie requests and watched cleanup via Radarr, lets household members request and manage titles from Telegram (**Nexus Talk**), and renders custom collection posters (**Nexus Poster**) without ever touching unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe **Nexus List** module uses MDBList, which requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Nexus List:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Nexus Automate & Discovery:** Search public lists, official lists, franchises, and creators, and automate Radarr downloads + watched cleanup safely on `nexus-automate` tagged items.\n- **Nexus Talk & Nexus Poster:** Request titles directly from Telegram and generate offline pure-Go collection artwork across 37 Silo languages, backed by the embedded SQLite `nexus.db` event ledger with automated daily backups.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
-          "setup_markdown": "1. Enter your **MDBList API Key (Required)** (from `mdblist.com/preferences/#api`), **Silo Admin API Key (Required)** (from **Admin → Sign-In & Security → API Keys**), and **TMDB API Key (Optional)** (short v3 API Key from `themoviedb.org/settings/api` for textless collection covers and HD widescreen backdrops) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **hour** by default — you can customize the schedule directly inside **Nexus** under **Settings → Nexus List**.",
+          "setup_markdown": "1. Enter your **MDBList API Key (Required)** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key (Required)** (from **Admin → Sign-In & Security → API Keys**) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Configure optional integrations (**TMDb**, **TheTVDB v4**, **Telegram**, **SABnzbd**, **Radarr**, **Sonarr**) directly inside **Nexus → Settings → Providers**.",
           "homepage_url": "https://github.com/spaceabovethetrees/silo-plugins",
           "source_url": "https://github.com/spaceabovethetrees/silo-plugins",
           "support_url": "https://github.com/spaceabovethetrees/silo-plugins/issues",
@@ -286,6 +286,38 @@
                   "id": "credentials-validate",
                   "method": "POST",
                   "path": "/api/credentials/validate",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "providers-tmdb-put",
+                  "method": "PUT",
+                  "path": "/api/providers/tmdb",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "providers-tmdb-test",
+                  "method": "POST",
+                  "path": "/api/providers/tmdb/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "providers-tvdb-put",
+                  "method": "PUT",
+                  "path": "/api/providers/tvdb",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "providers-tvdb-test",
+                  "method": "POST",
+                  "path": "/api/providers/tvdb/test",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -601,6 +633,22 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "backups-restore-post",
+                  "method": "POST",
+                  "path": "/api/backups/restore",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "backups-delete",
+                  "method": "DELETE",
+                  "path": "/api/backups",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -655,26 +703,6 @@
                 }
               ],
               "submit_label": "Save Silo API Key"
-            }
-          },
-          {
-            "key": "tmdb_settings",
-            "title": "TMDB API Key (Optional)",
-            "description": "Optional short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api for official textless collection covers and HD widescreen backdrops.",
-            "json_schema": "{\"type\":\"object\",\"properties\":{\"tmdb_api_key\":{\"type\":\"string\"}},\"additionalProperties\":false}",
-            "required": false,
-            "admin_form": {
-              "fields": [
-                {
-                  "key": "tmdb_api_key",
-                  "label": "TMDB API Key (Optional)",
-                  "description": "Short v3 API Key (NOT the long API Read Access Token) from themoviedb.org/settings/api. Used to fetch official textless covers for Nexus Poster and HD widescreen backdrops for the Nexus GUI.",
-                  "control": 3,
-                  "required": false,
-                  "secret": true
-                }
-              ],
-              "submit_label": "Save TMDB API Key"
             }
           }
         ],
@@ -938,6 +966,38 @@
             "id": "credentials-validate",
             "method": "POST",
             "path": "/api/credentials/validate",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "providers-tmdb-put",
+            "method": "PUT",
+            "path": "/api/providers/tmdb",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "providers-tmdb-test",
+            "method": "POST",
+            "path": "/api/providers/tmdb/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "providers-tvdb-put",
+            "method": "PUT",
+            "path": "/api/providers/tvdb",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "providers-tvdb-test",
+            "method": "POST",
+            "path": "/api/providers/tvdb/test",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1253,6 +1313,22 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "backups-restore-post",
+            "method": "POST",
+            "path": "/api/backups/restore",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "backups-delete",
+            "method": "DELETE",
+            "path": "/api/backups",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -1278,20 +1354,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-darwin-arm64",
-          "checksum": "b90712832aeccf4e2d7a0be2472659259b0465b55f0aaea4d45beb7aef719d4d"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-darwin-arm64",
+          "checksum": "d6d920d230d9fb68db186a5b34bf58f053ecb79d8865743f4f6614e3d334ce42"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-linux-amd64",
-          "checksum": "e2941184937b401292610f1ae076a9e98dcf69e0a6d862a143a24ec51183a771"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-linux-amd64",
+          "checksum": "0992fcf8bc5efe3ca5d7d894c9bff60f35efb7b4f8ef50813086758511a51aeb"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-linux-arm64",
-          "checksum": "d01f1a63a76ea82c81e71024f3b5bb6633bfa9c8898d6fc023a837dde6655252"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-linux-arm64",
+          "checksum": "1fd71ce9a254caf37907a1f60bdfe83009a27966bee6d4053a2c8fbdf4226461"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-windows-amd64.exe",
-          "checksum": "6a04a0ce260d69b0f0cbbd648bc94c544e221b089b9e55fcfea9d63312e81d82"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-windows-amd64.exe",
+          "checksum": "ee82491dece82a6c37f8d684c186876c5f65c41002b9992c8f2ba94b506e506c"
         }
       }
     }
