@@ -11,10 +11,10 @@
           "summary": "Automate for Silo — synchronize MDBList & Watchlist into Silo Collections, automate requests with Radarr, control via Telegram Nexus Talk, and craft custom Nexus Posters.",
           "description_markdown": "**Nexus** — *Automate for Silo*.\n\nSynchronizes your MDBList account into dedicated Silo collections, automates movie requests and watched cleanup via Radarr, lets household members request and manage titles from Telegram (**Nexus Talk**), and renders custom collection posters (**Nexus Poster**) without ever touching unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe **Nexus List** module uses MDBList, which requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Nexus List:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Nexus Automate & Discovery:** Search public lists, official lists, franchises, and creators, and automate Radarr downloads + watched cleanup safely on `nexus-automate` tagged items.\n- **Nexus Talk & Nexus Poster:** Request titles directly from Telegram and generate offline pure-Go collection artwork across 37 Silo languages, backed by the embedded SQLite `nexus.db` event ledger with automated daily backups.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
           "setup_markdown": "1. Enter your **MDBList API Key (Required)** (from `mdblist.com/preferences/#api`), **Silo Admin API Key (Required)** (from **Admin → Sign-In & Security → API Keys**), and **TMDB API Key (Optional)** (short v3 API Key from `themoviedb.org/settings/api` for textless collection covers and HD widescreen backdrops) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Sync runs automatically every **hour** by default — you can customize the schedule directly inside **Nexus** under **Settings → Nexus List**.",
-          "homepage_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
-          "source_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
-          "support_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/issues",
-          "changelog_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases",
+          "homepage_url": "https://github.com/spaceabovethetrees/silo-plugins",
+          "source_url": "https://github.com/spaceabovethetrees/silo-plugins",
+          "support_url": "https://github.com/spaceabovethetrees/silo-plugins/issues",
+          "changelog_url": "https://github.com/spaceabovethetrees/silo-plugins/blob/main/CHANGELOG.md",
           "publisher_name": "spaceabovethetrees",
           "publisher_url": "https://github.com/spaceabovethetrees",
           "license_spdx": "Nexus Source-Available License (v1.0)"
@@ -1275,7 +1275,7 @@
         ],
         "category": "Collections"
       },
-      "repo_url": "https://github.com/spaceabovethetrees/nexus-silo-plugin",
+      "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
           "url": "https://github.com/spaceabovethetrees/nexus-silo-plugin/releases/download/v1.7.0-beta.2/nexus-darwin-arm64",
