@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.7.0-beta.3",
-        "checksum": "0992fcf8bc5efe3ca5d7d894c9bff60f35efb7b4f8ef50813086758511a51aeb",
+        "version": "1.8.0-beta.1",
+        "checksum": "146a5e4c1be33672435212add2f7ec95f74948c93c7a6a45b7cb457c4c128749",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -459,6 +459,70 @@
                   "static_asset": false
                 },
                 {
+                  "id": "automate-master-post",
+                  "method": "POST",
+                  "path": "/api/automate/master",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-list-active-downloads-get",
+                  "method": "GET",
+                  "path": "/api/automate/list/active-downloads",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-list-stop-downloads-post",
+                  "method": "POST",
+                  "path": "/api/automate/list/stop-downloads",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-shelf-get",
+                  "method": "GET",
+                  "path": "/api/automate/shelf",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-shelf-keep-post",
+                  "method": "POST",
+                  "path": "/api/automate/shelf/keep",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-shelf-not-interested-post",
+                  "method": "POST",
+                  "path": "/api/automate/shelf/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-not-interested-get",
+                  "method": "GET",
+                  "path": "/api/automate/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-not-interested-delete",
+                  "method": "DELETE",
+                  "path": "/api/automate/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "telegram-logo-png-get",
                   "method": "GET",
                   "path": "/api/telegram/logo.png",
@@ -534,6 +598,30 @@
                   "id": "nexus-talk-config-put",
                   "method": "PUT",
                   "path": "/api/nexus-talk/config",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-shelf-get",
+                  "method": "GET",
+                  "path": "/api/nexus-talk/shelf",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-shelf-keep-post",
+                  "method": "POST",
+                  "path": "/api/nexus-talk/shelf/keep",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "nexus-talk-shelf-delete-post",
+                  "method": "POST",
+                  "path": "/api/nexus-talk/shelf/delete",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1139,6 +1227,70 @@
             "static_asset": false
           },
           {
+            "id": "automate-master-post",
+            "method": "POST",
+            "path": "/api/automate/master",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-list-active-downloads-get",
+            "method": "GET",
+            "path": "/api/automate/list/active-downloads",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-list-stop-downloads-post",
+            "method": "POST",
+            "path": "/api/automate/list/stop-downloads",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-shelf-get",
+            "method": "GET",
+            "path": "/api/automate/shelf",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-shelf-keep-post",
+            "method": "POST",
+            "path": "/api/automate/shelf/keep",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-shelf-not-interested-post",
+            "method": "POST",
+            "path": "/api/automate/shelf/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-not-interested-get",
+            "method": "GET",
+            "path": "/api/automate/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-not-interested-delete",
+            "method": "DELETE",
+            "path": "/api/automate/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "telegram-logo-png-get",
             "method": "GET",
             "path": "/api/telegram/logo.png",
@@ -1214,6 +1366,30 @@
             "id": "nexus-talk-config-put",
             "method": "PUT",
             "path": "/api/nexus-talk/config",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-shelf-get",
+            "method": "GET",
+            "path": "/api/nexus-talk/shelf",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-shelf-keep-post",
+            "method": "POST",
+            "path": "/api/nexus-talk/shelf/keep",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "nexus-talk-shelf-delete-post",
+            "method": "POST",
+            "path": "/api/nexus-talk/shelf/delete",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1354,20 +1530,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-darwin-arm64",
-          "checksum": "d6d920d230d9fb68db186a5b34bf58f053ecb79d8865743f4f6614e3d334ce42"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-darwin-arm64",
+          "checksum": "5fa2c85e10dd27c8a5202d00b8ff373d9ed2cb98538a606d5773434e02690039"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-linux-amd64",
-          "checksum": "0992fcf8bc5efe3ca5d7d894c9bff60f35efb7b4f8ef50813086758511a51aeb"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-linux-amd64",
+          "checksum": "146a5e4c1be33672435212add2f7ec95f74948c93c7a6a45b7cb457c4c128749"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-linux-arm64",
-          "checksum": "1fd71ce9a254caf37907a1f60bdfe83009a27966bee6d4053a2c8fbdf4226461"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-linux-arm64",
+          "checksum": "b869ac3e92e3aa1ab8a39dd7fd86939b52126af1a5cdd27ff31aaa249473533b"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.7.0-beta.3/nexus-windows-amd64.exe",
-          "checksum": "ee82491dece82a6c37f8d684c186876c5f65c41002b9992c8f2ba94b506e506c"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-windows-amd64.exe",
+          "checksum": "6bb814a1bd6986ad12c8f2e4948f178383a83e0a596163564887fcd9d3a78220"
         }
       }
     }
