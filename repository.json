@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.8.0-beta.1",
-        "checksum": "146a5e4c1be33672435212add2f7ec95f74948c93c7a6a45b7cb457c4c128749",
+        "version": "1.8.0-beta.2",
+        "checksum": "40f9f9100cf2af9b7b5550687afcad711a8729d760ef4fb0cf81b2358484a44a",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -131,14 +131,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "logs-debug-download",
-                  "method": "GET",
-                  "path": "/api/logs/debug-download",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "changelog",
                   "method": "GET",
                   "path": "/api/changelog",
@@ -230,14 +222,6 @@
                   "id": "poster-delete",
                   "method": "DELETE",
                   "path": "/api/poster",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-emojis-get",
-                  "method": "GET",
-                  "path": "/api/poster/emojis",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -387,14 +371,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-jobs-forecast-get",
-                  "method": "GET",
-                  "path": "/api/automate/jobs/forecast",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "automate-jobs-reorder-post",
                   "method": "POST",
                   "path": "/api/automate/jobs/reorder",
@@ -435,14 +411,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-watchdog-run-post",
-                  "method": "POST",
-                  "path": "/api/automate/watchdog/run",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "poster-catalog-get",
                   "method": "GET",
                   "path": "/api/poster/catalog",
@@ -451,25 +419,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-statistics-get",
-                  "method": "GET",
-                  "path": "/api/automate/statistics",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "automate-master-post",
                   "method": "POST",
                   "path": "/api/automate/master",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-list-active-downloads-get",
-                  "method": "GET",
-                  "path": "/api/automate/list/active-downloads",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -523,14 +475,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "telegram-logo-png-get",
-                  "method": "GET",
-                  "path": "/api/telegram/logo.png",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "telegram-logo-get",
                   "method": "GET",
                   "path": "/api/telegram/logo",
@@ -558,14 +502,6 @@
                   "id": "telegram-pairing-start-post",
                   "method": "POST",
                   "path": "/api/telegram/pairing/start",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-pairing-qr-get",
-                  "method": "GET",
-                  "path": "/api/telegram/pairing/qr.svg",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -659,22 +595,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "nexus-talk-providers-get",
-                  "method": "GET",
-                  "path": "/api/nexus-talk/providers",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-sync-post",
-                  "method": "POST",
-                  "path": "/api/nexus-talk/sync",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "events-get",
                   "method": "GET",
                   "path": "/api/events",
@@ -734,6 +654,78 @@
                   "id": "backups-delete",
                   "method": "DELETE",
                   "path": "/api/backups",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "system-reset-db-post",
+                  "method": "POST",
+                  "path": "/api/system/reset-db",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "system-factory-reset-post",
+                  "method": "POST",
+                  "path": "/api/system/factory-reset",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poll-get",
+                  "method": "GET",
+                  "path": "/api/poll",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "logs-export-get",
+                  "method": "GET",
+                  "path": "/api/logs/export",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-studio-get",
+                  "method": "GET",
+                  "path": "/api/poster/studio",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-templates-post",
+                  "method": "POST",
+                  "path": "/api/poster/templates",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-templates-delete",
+                  "method": "DELETE",
+                  "path": "/api/poster/templates/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "poster-templates-default-post",
+                  "method": "POST",
+                  "path": "/api/poster/templates/{id}/default",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "automate-run-list-post",
+                  "method": "POST",
+                  "path": "/api/automate/run-list",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -899,14 +891,6 @@
             "static_asset": false
           },
           {
-            "id": "logs-debug-download",
-            "method": "GET",
-            "path": "/api/logs/debug-download",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "changelog",
             "method": "GET",
             "path": "/api/changelog",
@@ -998,14 +982,6 @@
             "id": "poster-delete",
             "method": "DELETE",
             "path": "/api/poster",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-emojis-get",
-            "method": "GET",
-            "path": "/api/poster/emojis",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1155,14 +1131,6 @@
             "static_asset": false
           },
           {
-            "id": "automate-jobs-forecast-get",
-            "method": "GET",
-            "path": "/api/automate/jobs/forecast",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "automate-jobs-reorder-post",
             "method": "POST",
             "path": "/api/automate/jobs/reorder",
@@ -1203,14 +1171,6 @@
             "static_asset": false
           },
           {
-            "id": "automate-watchdog-run-post",
-            "method": "POST",
-            "path": "/api/automate/watchdog/run",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "poster-catalog-get",
             "method": "GET",
             "path": "/api/poster/catalog",
@@ -1219,25 +1179,9 @@
             "static_asset": false
           },
           {
-            "id": "automate-statistics-get",
-            "method": "GET",
-            "path": "/api/automate/statistics",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "automate-master-post",
             "method": "POST",
             "path": "/api/automate/master",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-list-active-downloads-get",
-            "method": "GET",
-            "path": "/api/automate/list/active-downloads",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1291,14 +1235,6 @@
             "static_asset": false
           },
           {
-            "id": "telegram-logo-png-get",
-            "method": "GET",
-            "path": "/api/telegram/logo.png",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "telegram-logo-get",
             "method": "GET",
             "path": "/api/telegram/logo",
@@ -1326,14 +1262,6 @@
             "id": "telegram-pairing-start-post",
             "method": "POST",
             "path": "/api/telegram/pairing/start",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-pairing-qr-get",
-            "method": "GET",
-            "path": "/api/telegram/pairing/qr.svg",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1427,22 +1355,6 @@
             "static_asset": false
           },
           {
-            "id": "nexus-talk-providers-get",
-            "method": "GET",
-            "path": "/api/nexus-talk/providers",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-sync-post",
-            "method": "POST",
-            "path": "/api/nexus-talk/sync",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "events-get",
             "method": "GET",
             "path": "/api/events",
@@ -1505,6 +1417,78 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "system-reset-db-post",
+            "method": "POST",
+            "path": "/api/system/reset-db",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "system-factory-reset-post",
+            "method": "POST",
+            "path": "/api/system/factory-reset",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poll-get",
+            "method": "GET",
+            "path": "/api/poll",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "logs-export-get",
+            "method": "GET",
+            "path": "/api/logs/export",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-studio-get",
+            "method": "GET",
+            "path": "/api/poster/studio",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-templates-post",
+            "method": "POST",
+            "path": "/api/poster/templates",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-templates-delete",
+            "method": "DELETE",
+            "path": "/api/poster/templates/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "poster-templates-default-post",
+            "method": "POST",
+            "path": "/api/poster/templates/{id}/default",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "automate-run-list-post",
+            "method": "POST",
+            "path": "/api/automate/run-list",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -1530,20 +1514,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-darwin-arm64",
-          "checksum": "5fa2c85e10dd27c8a5202d00b8ff373d9ed2cb98538a606d5773434e02690039"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-darwin-arm64",
+          "checksum": "2c29115a1a1ed5f7c540da0e474fa9869dc91182841f45272524bf842a2b91a0"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-linux-amd64",
-          "checksum": "146a5e4c1be33672435212add2f7ec95f74948c93c7a6a45b7cb457c4c128749"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-linux-amd64",
+          "checksum": "40f9f9100cf2af9b7b5550687afcad711a8729d760ef4fb0cf81b2358484a44a"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-linux-arm64",
-          "checksum": "b869ac3e92e3aa1ab8a39dd7fd86939b52126af1a5cdd27ff31aaa249473533b"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-linux-arm64",
+          "checksum": "98b631b1da1e656a090b84d3b8c526f53bfb64159e8119ba81c9b89ae68cde00"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.1/nexus-windows-amd64.exe",
-          "checksum": "6bb814a1bd6986ad12c8f2e4948f178383a83e0a596163564887fcd9d3a78220"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-windows-amd64.exe",
+          "checksum": "2abd86ac0d4d07cdf0f91e06b7ab6ce09f6cbe9cd0f2760481c378fa014901b3"
         }
       }
     }
