@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.8.0-beta.2",
-        "checksum": "40f9f9100cf2af9b7b5550687afcad711a8729d760ef4fb0cf81b2358484a44a",
+        "version": "1.8.0-beta.3",
+        "checksum": "5c5e220a3e9b523853998c7c43b68a096f747d52eefe0a9d32e7097f4f683ff7",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -43,21 +43,9 @@
                   "access": "admin"
                 },
                 {
-                  "id": "refresh",
-                  "method": "POST",
-                  "path": "/api/refresh",
-                  "access": "admin"
-                },
-                {
                   "id": "rules",
                   "method": "PUT",
                   "path": "/api/rules",
-                  "access": "admin"
-                },
-                {
-                  "id": "sync",
-                  "method": "POST",
-                  "path": "/api/sync",
                   "access": "admin"
                 },
                 {
@@ -110,14 +98,6 @@
                   "id": "settings-general-put",
                   "method": "PUT",
                   "path": "/api/settings/general",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "schedule",
-                  "method": "POST",
-                  "path": "/api/schedule",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -195,14 +175,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "poster-regenerate-post",
-                  "method": "POST",
-                  "path": "/api/poster/regenerate",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "poster-artwork-get",
                   "method": "GET",
                   "path": "/api/poster/artwork",
@@ -238,14 +210,6 @@
                   "id": "tmdb-settings-put",
                   "method": "PUT",
                   "path": "/api/tmdb/settings",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "tmdb-backdrops-refresh-post",
-                  "method": "POST",
-                  "path": "/api/tmdb/backdrops/refresh",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -307,14 +271,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "lists-preview-posters",
-                  "method": "POST",
-                  "path": "/api/lists/preview-posters",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "automate-config-put",
                   "method": "PUT",
                   "path": "/api/automate/config",
@@ -358,14 +314,6 @@
                   "id": "automate-rule-put",
                   "method": "PUT",
                   "path": "/api/automate/rule",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-run-post",
-                  "method": "POST",
-                  "path": "/api/automate/run",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -729,6 +677,14 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "maintenance-sync-post",
+                  "method": "POST",
+                  "path": "/api/maintenance/sync",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -803,21 +759,9 @@
             "access": "admin"
           },
           {
-            "id": "refresh",
-            "method": "POST",
-            "path": "/api/refresh",
-            "access": "admin"
-          },
-          {
             "id": "rules",
             "method": "PUT",
             "path": "/api/rules",
-            "access": "admin"
-          },
-          {
-            "id": "sync",
-            "method": "POST",
-            "path": "/api/sync",
             "access": "admin"
           },
           {
@@ -870,14 +814,6 @@
             "id": "settings-general-put",
             "method": "PUT",
             "path": "/api/settings/general",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "schedule",
-            "method": "POST",
-            "path": "/api/schedule",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -955,14 +891,6 @@
             "static_asset": false
           },
           {
-            "id": "poster-regenerate-post",
-            "method": "POST",
-            "path": "/api/poster/regenerate",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "poster-artwork-get",
             "method": "GET",
             "path": "/api/poster/artwork",
@@ -998,14 +926,6 @@
             "id": "tmdb-settings-put",
             "method": "PUT",
             "path": "/api/tmdb/settings",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "tmdb-backdrops-refresh-post",
-            "method": "POST",
-            "path": "/api/tmdb/backdrops/refresh",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1067,14 +987,6 @@
             "static_asset": false
           },
           {
-            "id": "lists-preview-posters",
-            "method": "POST",
-            "path": "/api/lists/preview-posters",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "automate-config-put",
             "method": "PUT",
             "path": "/api/automate/config",
@@ -1118,14 +1030,6 @@
             "id": "automate-rule-put",
             "method": "PUT",
             "path": "/api/automate/rule",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-run-post",
-            "method": "POST",
-            "path": "/api/automate/run",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1489,6 +1393,14 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "maintenance-sync-post",
+            "method": "POST",
+            "path": "/api/maintenance/sync",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -1514,20 +1426,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-darwin-arm64",
-          "checksum": "2c29115a1a1ed5f7c540da0e474fa9869dc91182841f45272524bf842a2b91a0"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-darwin-arm64",
+          "checksum": "53c29b41f4e85a5726c76006b25cef80e9201f56e1718852a928f18293f1cb47"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-linux-amd64",
-          "checksum": "40f9f9100cf2af9b7b5550687afcad711a8729d760ef4fb0cf81b2358484a44a"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-linux-amd64",
+          "checksum": "5c5e220a3e9b523853998c7c43b68a096f747d52eefe0a9d32e7097f4f683ff7"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-linux-arm64",
-          "checksum": "98b631b1da1e656a090b84d3b8c526f53bfb64159e8119ba81c9b89ae68cde00"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-linux-arm64",
+          "checksum": "36749a51279cef20f5bf01bdd7da43eb5f9d04a6b60617a3b0a01f23574e6947"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.2/nexus-windows-amd64.exe",
-          "checksum": "2abd86ac0d4d07cdf0f91e06b7ab6ce09f6cbe9cd0f2760481c378fa014901b3"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-windows-amd64.exe",
+          "checksum": "d56c4f1b516693d7577bca6875a91c292cb052ad43628879c260854a5bfdd5fa"
         }
       }
     }
