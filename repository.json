@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.8.0-beta.6",
-        "checksum": "b10ba089ef9477415f904117e2504950351102ba6aba01613af60536a36b4c3f",
+        "version": "1.8.0-beta.7",
+        "checksum": "dfa02523166adeaa38e79ec24b25bfe3f0a6c4e0e49442eb6047ead997534562",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -47,6 +47,22 @@
                   "method": "PUT",
                   "path": "/api/rules",
                   "access": "admin"
+                },
+                {
+                  "id": "rules-post",
+                  "method": "POST",
+                  "path": "/api/rules",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "rules-patch",
+                  "method": "PATCH",
+                  "path": "/api/rules",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 },
                 {
                   "id": "locales",
@@ -783,6 +799,22 @@
                   "static_asset": false
                 },
                 {
+                  "id": "api-v1-lists-rules-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/rules",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-rules-patch",
+                  "method": "PATCH",
+                  "path": "/api/v1/lists/rules",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "api-v1-lists-sync-post",
                   "method": "POST",
                   "path": "/api/v1/lists/sync",
@@ -1315,6 +1347,22 @@
             "method": "PUT",
             "path": "/api/rules",
             "access": "admin"
+          },
+          {
+            "id": "rules-post",
+            "method": "POST",
+            "path": "/api/rules",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "rules-patch",
+            "method": "PATCH",
+            "path": "/api/rules",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           },
           {
             "id": "locales",
@@ -2051,6 +2099,22 @@
             "static_asset": false
           },
           {
+            "id": "api-v1-lists-rules-post",
+            "method": "POST",
+            "path": "/api/v1/lists/rules",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-rules-patch",
+            "method": "PATCH",
+            "path": "/api/v1/lists/rules",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "api-v1-lists-sync-post",
             "method": "POST",
             "path": "/api/v1/lists/sync",
@@ -2530,20 +2594,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.6/nexus-darwin-arm64",
-          "checksum": "26c9ea25effdb67938968fc73dea083a66c3e0155181707ec2b21d3789f0eacc"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.7/nexus-darwin-arm64",
+          "checksum": "7c9ca2af865dc4a4e96d023e85a072644bfa784a68d6b480b4d0f5ed7501719a"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.6/nexus-linux-amd64",
-          "checksum": "b10ba089ef9477415f904117e2504950351102ba6aba01613af60536a36b4c3f"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.7/nexus-linux-amd64",
+          "checksum": "dfa02523166adeaa38e79ec24b25bfe3f0a6c4e0e49442eb6047ead997534562"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.6/nexus-linux-arm64",
-          "checksum": "ad26ecc1e5ee427819b73687fac20efd87ed15b3b72b0086cf882d391cda863b"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.7/nexus-linux-arm64",
+          "checksum": "c883d754060034c187d1d0a34a36b9b1c7332b5712d18122bc25b1e4f94c0b87"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.6/nexus-windows-amd64.exe",
-          "checksum": "0212f2e40bf36b5a8f64fb2efb1bdad00fefc9c18f068e35b4500d3bde673278"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.7/nexus-windows-amd64.exe",
+          "checksum": "b1ff1a9bd058951832838c42d180e16de8e02ec93c0fa05a9e61451fe0755f6e"
         }
       }
     }
