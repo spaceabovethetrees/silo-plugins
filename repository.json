@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.8.0-beta.3",
-        "checksum": "5c5e220a3e9b523853998c7c43b68a096f747d52eefe0a9d32e7097f4f683ff7",
+        "version": "1.8.0-beta.4",
+        "checksum": "7d3c0d9aed8a08484e3bac5a615f0dbc5ae56b48ede963b6c58d93797cbf70a7",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -271,153 +271,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-config-put",
-                  "method": "PUT",
-                  "path": "/api/automate/config",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-radarr-test",
-                  "method": "POST",
-                  "path": "/api/automate/radarr/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-radarr-profile",
-                  "method": "POST",
-                  "path": "/api/automate/radarr/profile",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-sonarr-test",
-                  "method": "POST",
-                  "path": "/api/automate/sonarr/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-sabnzbd-test",
-                  "method": "POST",
-                  "path": "/api/automate/sabnzbd/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-rule-put",
-                  "method": "PUT",
-                  "path": "/api/automate/rule",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-jobs-reorder-post",
-                  "method": "POST",
-                  "path": "/api/automate/jobs/reorder",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-jobs-run-post",
-                  "method": "POST",
-                  "path": "/api/automate/jobs/run",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-quarantine-clear-post",
-                  "method": "POST",
-                  "path": "/api/automate/quarantine/clear",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-lists-get",
-                  "method": "GET",
-                  "path": "/api/automate/lists/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-silo-profiles-get",
-                  "method": "GET",
-                  "path": "/api/automate/silo-profiles",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "poster-catalog-get",
                   "method": "GET",
                   "path": "/api/poster/catalog",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-master-post",
-                  "method": "POST",
-                  "path": "/api/automate/master",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-list-stop-downloads-post",
-                  "method": "POST",
-                  "path": "/api/automate/list/stop-downloads",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-shelf-get",
-                  "method": "GET",
-                  "path": "/api/automate/shelf",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-shelf-keep-post",
-                  "method": "POST",
-                  "path": "/api/automate/shelf/keep",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-shelf-not-interested-post",
-                  "method": "POST",
-                  "path": "/api/automate/shelf/not-interested",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-not-interested-get",
-                  "method": "GET",
-                  "path": "/api/automate/not-interested",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "automate-not-interested-delete",
-                  "method": "DELETE",
-                  "path": "/api/automate/not-interested",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -671,17 +527,713 @@
                   "static_asset": false
                 },
                 {
-                  "id": "automate-run-list-post",
+                  "id": "maintenance-sync-post",
                   "method": "POST",
-                  "path": "/api/automate/run-list",
+                  "path": "/api/maintenance/sync",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "maintenance-sync-post",
+                  "id": "api-v1-system-ping-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/ping",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-state-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/state",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-poll-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/poll",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-settings-put",
+                  "method": "PUT",
+                  "path": "/api/v1/system/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-settings-general-put",
+                  "method": "PUT",
+                  "path": "/api/v1/system/settings/general",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-settings-datetime-put",
+                  "method": "PUT",
+                  "path": "/api/v1/system/settings/datetime",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-logs-get",
+                  "method": "GET",
+                  "path": "/api/v1/logs",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-logs-export-get",
+                  "method": "GET",
+                  "path": "/api/v1/logs/export",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-logs-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/logs",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-logs-export-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/logs/export",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-logs-anonymized-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/logs/anonymized",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-logs-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/system/logs",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-changelog-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/changelog",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-events-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/events",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-statistics-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/statistics",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-audit-log-get",
+                  "method": "GET",
+                  "path": "/api/v1/system/audit-log",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-reset-db-post",
                   "method": "POST",
-                  "path": "/api/maintenance/sync",
+                  "path": "/api/v1/system/reset-db",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-system-factory-reset-post",
+                  "method": "POST",
+                  "path": "/api/v1/system/factory-reset",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-validate-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/validate",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tmdb-put",
+                  "method": "PUT",
+                  "path": "/api/v1/providers/tmdb",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tmdb-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/tmdb/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tvdb-put",
+                  "method": "PUT",
+                  "path": "/api/v1/providers/tvdb",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tvdb-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/tvdb/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tmdb-settings-put",
+                  "method": "PUT",
+                  "path": "/api/v1/providers/tmdb/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tmdb-search-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/tmdb/search",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-tmdb-title-posters-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/tmdb/title-posters",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-radarr-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/radarr/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-radarr-profile-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/radarr/profile",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-sonarr-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/sonarr/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-sabnzbd-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/sabnzbd/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-rules-put",
+                  "method": "PUT",
+                  "path": "/api/v1/lists/rules",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-sync-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/sync",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-delete-collection-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/delete-collection",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-discover-get",
+                  "method": "GET",
+                  "path": "/api/v1/lists/discover",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-open-get",
+                  "method": "GET",
+                  "path": "/api/v1/lists/open",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-like-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/like",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-unlike-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/unlike",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelf-items-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelf-items",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelf-items-keep-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelf-items/keep",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelf-items-not-interested-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelf-items/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelf-items-not-interested-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelf-items/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelf-items-not-interested-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/shelf-items/not-interested",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-preview-get",
+                  "method": "GET",
+                  "path": "/api/v1/poster/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-preview-post",
+                  "method": "POST",
+                  "path": "/api/v1/poster/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-settings-put",
+                  "method": "PUT",
+                  "path": "/api/v1/poster/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-artwork-get",
+                  "method": "GET",
+                  "path": "/api/v1/poster/artwork",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-extract-colors-post",
+                  "method": "POST",
+                  "path": "/api/v1/poster/extract-colors",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/poster",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-catalog-get",
+                  "method": "GET",
+                  "path": "/api/v1/poster/catalog",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-emoji-get",
+                  "method": "GET",
+                  "path": "/api/v1/poster/emoji",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-studio-get",
+                  "method": "GET",
+                  "path": "/api/v1/poster/studio",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-templates-post",
+                  "method": "POST",
+                  "path": "/api/v1/poster/templates",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-templates-id-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/poster/templates/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-poster-templates-id-default-post",
+                  "method": "POST",
+                  "path": "/api/v1/poster/templates/{id}/default",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/talk/telegram/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-config-put",
+                  "method": "PUT",
+                  "path": "/api/v1/talk/config",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-presets-post",
+                  "method": "POST",
+                  "path": "/api/v1/talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-presets-put",
+                  "method": "PUT",
+                  "path": "/api/v1/talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-presets-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/talk/presets",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-presets-reorder-post",
+                  "method": "POST",
+                  "path": "/api/v1/talk/presets/reorder",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-shelf-get",
+                  "method": "GET",
+                  "path": "/api/v1/talk/shelf",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-shelf-keep-post",
+                  "method": "POST",
+                  "path": "/api/v1/talk/shelf/keep",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-shelf-delete-post",
+                  "method": "POST",
+                  "path": "/api/v1/talk/shelf/delete",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-get",
+                  "method": "GET",
+                  "path": "/api/v1/backups",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-now-post",
+                  "method": "POST",
+                  "path": "/api/v1/backups/now",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-download-get",
+                  "method": "GET",
+                  "path": "/api/v1/backups/download",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-restore-post",
+                  "method": "POST",
+                  "path": "/api/v1/backups/restore",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/backups",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-silo-profiles-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelves/silo-profiles",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-orders-quarantine-clear-post",
+                  "method": "POST",
+                  "path": "/api/v1/orders/quarantine/clear",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-get",
+                  "method": "GET",
+                  "path": "/api/v1/lists",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-letterboxd-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/letterboxd",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-letterboxd-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/lists/letterboxd",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-search-get",
+                  "method": "GET",
+                  "path": "/api/v1/lists/search",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelves",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelves",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-id-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelves/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-id-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/shelves/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-orders-get",
+                  "method": "GET",
+                  "path": "/api/v1/orders",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-arr-put",
+                  "method": "PUT",
+                  "path": "/api/v1/providers/arr",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-id-put",
+                  "method": "PUT",
+                  "path": "/api/v1/shelves/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-preview-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelves/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-settings-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelves/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-settings-put",
+                  "method": "PUT",
+                  "path": "/api/v1/shelves/settings",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-jobs-get",
+                  "method": "GET",
+                  "path": "/api/v1/shelves/jobs",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-jobs-reorder-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelves/jobs/reorder",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-id-run-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelves/{id}/run",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-shelves-id-pause-post",
+                  "method": "POST",
+                  "path": "/api/v1/shelves/{id}/pause",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -987,153 +1539,9 @@
             "static_asset": false
           },
           {
-            "id": "automate-config-put",
-            "method": "PUT",
-            "path": "/api/automate/config",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-radarr-test",
-            "method": "POST",
-            "path": "/api/automate/radarr/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-radarr-profile",
-            "method": "POST",
-            "path": "/api/automate/radarr/profile",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-sonarr-test",
-            "method": "POST",
-            "path": "/api/automate/sonarr/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-sabnzbd-test",
-            "method": "POST",
-            "path": "/api/automate/sabnzbd/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-rule-put",
-            "method": "PUT",
-            "path": "/api/automate/rule",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-jobs-reorder-post",
-            "method": "POST",
-            "path": "/api/automate/jobs/reorder",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-jobs-run-post",
-            "method": "POST",
-            "path": "/api/automate/jobs/run",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-quarantine-clear-post",
-            "method": "POST",
-            "path": "/api/automate/quarantine/clear",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-lists-get",
-            "method": "GET",
-            "path": "/api/automate/lists/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-silo-profiles-get",
-            "method": "GET",
-            "path": "/api/automate/silo-profiles",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "poster-catalog-get",
             "method": "GET",
             "path": "/api/poster/catalog",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-master-post",
-            "method": "POST",
-            "path": "/api/automate/master",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-list-stop-downloads-post",
-            "method": "POST",
-            "path": "/api/automate/list/stop-downloads",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-shelf-get",
-            "method": "GET",
-            "path": "/api/automate/shelf",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-shelf-keep-post",
-            "method": "POST",
-            "path": "/api/automate/shelf/keep",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-shelf-not-interested-post",
-            "method": "POST",
-            "path": "/api/automate/shelf/not-interested",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-not-interested-get",
-            "method": "GET",
-            "path": "/api/automate/not-interested",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "automate-not-interested-delete",
-            "method": "DELETE",
-            "path": "/api/automate/not-interested",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1387,17 +1795,713 @@
             "static_asset": false
           },
           {
-            "id": "automate-run-list-post",
+            "id": "maintenance-sync-post",
             "method": "POST",
-            "path": "/api/automate/run-list",
+            "path": "/api/maintenance/sync",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "maintenance-sync-post",
+            "id": "api-v1-system-ping-get",
+            "method": "GET",
+            "path": "/api/v1/system/ping",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-state-get",
+            "method": "GET",
+            "path": "/api/v1/system/state",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-poll-get",
+            "method": "GET",
+            "path": "/api/v1/system/poll",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-settings-put",
+            "method": "PUT",
+            "path": "/api/v1/system/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-settings-general-put",
+            "method": "PUT",
+            "path": "/api/v1/system/settings/general",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-settings-datetime-put",
+            "method": "PUT",
+            "path": "/api/v1/system/settings/datetime",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-logs-get",
+            "method": "GET",
+            "path": "/api/v1/logs",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-logs-export-get",
+            "method": "GET",
+            "path": "/api/v1/logs/export",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-logs-get",
+            "method": "GET",
+            "path": "/api/v1/system/logs",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-logs-export-get",
+            "method": "GET",
+            "path": "/api/v1/system/logs/export",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-logs-anonymized-get",
+            "method": "GET",
+            "path": "/api/v1/system/logs/anonymized",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-logs-delete",
+            "method": "DELETE",
+            "path": "/api/v1/system/logs",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-changelog-get",
+            "method": "GET",
+            "path": "/api/v1/system/changelog",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-events-get",
+            "method": "GET",
+            "path": "/api/v1/system/events",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-statistics-get",
+            "method": "GET",
+            "path": "/api/v1/system/statistics",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-audit-log-get",
+            "method": "GET",
+            "path": "/api/v1/system/audit-log",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-reset-db-post",
             "method": "POST",
-            "path": "/api/maintenance/sync",
+            "path": "/api/v1/system/reset-db",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-system-factory-reset-post",
+            "method": "POST",
+            "path": "/api/v1/system/factory-reset",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-validate-post",
+            "method": "POST",
+            "path": "/api/v1/providers/validate",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tmdb-put",
+            "method": "PUT",
+            "path": "/api/v1/providers/tmdb",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tmdb-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/tmdb/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tvdb-put",
+            "method": "PUT",
+            "path": "/api/v1/providers/tvdb",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tvdb-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/tvdb/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tmdb-settings-put",
+            "method": "PUT",
+            "path": "/api/v1/providers/tmdb/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tmdb-search-get",
+            "method": "GET",
+            "path": "/api/v1/providers/tmdb/search",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-tmdb-title-posters-get",
+            "method": "GET",
+            "path": "/api/v1/providers/tmdb/title-posters",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-radarr-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/radarr/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-radarr-profile-post",
+            "method": "POST",
+            "path": "/api/v1/providers/radarr/profile",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-sonarr-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/sonarr/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-sabnzbd-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/sabnzbd/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-rules-put",
+            "method": "PUT",
+            "path": "/api/v1/lists/rules",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-sync-post",
+            "method": "POST",
+            "path": "/api/v1/lists/sync",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-delete-collection-post",
+            "method": "POST",
+            "path": "/api/v1/lists/delete-collection",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-discover-get",
+            "method": "GET",
+            "path": "/api/v1/lists/discover",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-open-get",
+            "method": "GET",
+            "path": "/api/v1/lists/open",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-like-post",
+            "method": "POST",
+            "path": "/api/v1/lists/like",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-unlike-post",
+            "method": "POST",
+            "path": "/api/v1/lists/unlike",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelf-items-get",
+            "method": "GET",
+            "path": "/api/v1/shelf-items",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelf-items-keep-post",
+            "method": "POST",
+            "path": "/api/v1/shelf-items/keep",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelf-items-not-interested-post",
+            "method": "POST",
+            "path": "/api/v1/shelf-items/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelf-items-not-interested-get",
+            "method": "GET",
+            "path": "/api/v1/shelf-items/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelf-items-not-interested-delete",
+            "method": "DELETE",
+            "path": "/api/v1/shelf-items/not-interested",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-preview-get",
+            "method": "GET",
+            "path": "/api/v1/poster/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-preview-post",
+            "method": "POST",
+            "path": "/api/v1/poster/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-settings-put",
+            "method": "PUT",
+            "path": "/api/v1/poster/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-artwork-get",
+            "method": "GET",
+            "path": "/api/v1/poster/artwork",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-extract-colors-post",
+            "method": "POST",
+            "path": "/api/v1/poster/extract-colors",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-delete",
+            "method": "DELETE",
+            "path": "/api/v1/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-catalog-get",
+            "method": "GET",
+            "path": "/api/v1/poster/catalog",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-emoji-get",
+            "method": "GET",
+            "path": "/api/v1/poster/emoji",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-studio-get",
+            "method": "GET",
+            "path": "/api/v1/poster/studio",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-templates-post",
+            "method": "POST",
+            "path": "/api/v1/poster/templates",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-templates-id-delete",
+            "method": "DELETE",
+            "path": "/api/v1/poster/templates/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-poster-templates-id-default-post",
+            "method": "POST",
+            "path": "/api/v1/poster/templates/{id}/default",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-test-post",
+            "method": "POST",
+            "path": "/api/v1/talk/telegram/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-config-put",
+            "method": "PUT",
+            "path": "/api/v1/talk/config",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-presets-post",
+            "method": "POST",
+            "path": "/api/v1/talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-presets-put",
+            "method": "PUT",
+            "path": "/api/v1/talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-presets-delete",
+            "method": "DELETE",
+            "path": "/api/v1/talk/presets",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-presets-reorder-post",
+            "method": "POST",
+            "path": "/api/v1/talk/presets/reorder",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-shelf-get",
+            "method": "GET",
+            "path": "/api/v1/talk/shelf",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-shelf-keep-post",
+            "method": "POST",
+            "path": "/api/v1/talk/shelf/keep",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-shelf-delete-post",
+            "method": "POST",
+            "path": "/api/v1/talk/shelf/delete",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-get",
+            "method": "GET",
+            "path": "/api/v1/backups",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-now-post",
+            "method": "POST",
+            "path": "/api/v1/backups/now",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-download-get",
+            "method": "GET",
+            "path": "/api/v1/backups/download",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-restore-post",
+            "method": "POST",
+            "path": "/api/v1/backups/restore",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-delete",
+            "method": "DELETE",
+            "path": "/api/v1/backups",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-silo-profiles-get",
+            "method": "GET",
+            "path": "/api/v1/shelves/silo-profiles",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-orders-quarantine-clear-post",
+            "method": "POST",
+            "path": "/api/v1/orders/quarantine/clear",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-get",
+            "method": "GET",
+            "path": "/api/v1/lists",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-letterboxd-post",
+            "method": "POST",
+            "path": "/api/v1/lists/letterboxd",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-letterboxd-delete",
+            "method": "DELETE",
+            "path": "/api/v1/lists/letterboxd",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-search-get",
+            "method": "GET",
+            "path": "/api/v1/lists/search",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-get",
+            "method": "GET",
+            "path": "/api/v1/shelves",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-post",
+            "method": "POST",
+            "path": "/api/v1/shelves",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-id-get",
+            "method": "GET",
+            "path": "/api/v1/shelves/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-id-delete",
+            "method": "DELETE",
+            "path": "/api/v1/shelves/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-orders-get",
+            "method": "GET",
+            "path": "/api/v1/orders",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-arr-put",
+            "method": "PUT",
+            "path": "/api/v1/providers/arr",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-id-put",
+            "method": "PUT",
+            "path": "/api/v1/shelves/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-preview-post",
+            "method": "POST",
+            "path": "/api/v1/shelves/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-settings-get",
+            "method": "GET",
+            "path": "/api/v1/shelves/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-settings-put",
+            "method": "PUT",
+            "path": "/api/v1/shelves/settings",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-jobs-get",
+            "method": "GET",
+            "path": "/api/v1/shelves/jobs",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-jobs-reorder-post",
+            "method": "POST",
+            "path": "/api/v1/shelves/jobs/reorder",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-id-run-post",
+            "method": "POST",
+            "path": "/api/v1/shelves/{id}/run",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-shelves-id-pause-post",
+            "method": "POST",
+            "path": "/api/v1/shelves/{id}/pause",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -1426,20 +2530,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-darwin-arm64",
-          "checksum": "53c29b41f4e85a5726c76006b25cef80e9201f56e1718852a928f18293f1cb47"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.4/nexus-darwin-arm64",
+          "checksum": "99ae79b6034156f909fc8e02c93b0fca4bbfba53d1fb8c47f752292877ec563d"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-linux-amd64",
-          "checksum": "5c5e220a3e9b523853998c7c43b68a096f747d52eefe0a9d32e7097f4f683ff7"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.4/nexus-linux-amd64",
+          "checksum": "7d3c0d9aed8a08484e3bac5a615f0dbc5ae56b48ede963b6c58d93797cbf70a7"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-linux-arm64",
-          "checksum": "36749a51279cef20f5bf01bdd7da43eb5f9d04a6b60617a3b0a01f23574e6947"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.4/nexus-linux-arm64",
+          "checksum": "f1ccc1612b32c545345436f16f6a79cefa81eaddba0c7ca4654379ccb97b105c"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.3/nexus-windows-amd64.exe",
-          "checksum": "d56c4f1b516693d7577bca6875a91c292cb052ad43628879c260854a5bfdd5fa"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.4/nexus-windows-amd64.exe",
+          "checksum": "00a85fc0313e51b730b5152c42dc0b204ce2e25b4861bb0923d05f6e6a7a682b"
         }
       }
     }
