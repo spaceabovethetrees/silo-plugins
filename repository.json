@@ -3,14 +3,14 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "1.8.0-beta.8",
-        "checksum": "1231263f182ff8ef699f885e6058801f40038109c6651cbcc3138b0e489869c8",
+        "version": "2.0.0-beta.1",
+        "checksum": "1855020c5a3ac19db45e965c4bc27486f935156c796887bbae83d2a7dec4c960",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
-          "summary": "Automate for Silo — synchronize MDBList & Watchlist into Silo Collections, automate requests with Radarr, control via Telegram Nexus Talk, and craft custom Nexus Posters.",
-          "description_markdown": "**Nexus** — *Automate for Silo*.\n\nSynchronizes your MDBList account into dedicated Silo collections, automates movie requests and watched cleanup via Radarr, lets household members request and manage titles from Telegram (**Nexus Talk**), and renders custom collection posters (**Nexus Poster**) without ever touching unrelated collections.\n\n**Built Exclusively for MDBList Patrons / Supporters**\nThe **Nexus List** module uses MDBList, which requires an active **MDBList Patron / Supporter** subscription (**Basic**, **Standard**, **Plus**, or **VIP** tier on [MDBList.com](https://docs.mdblist.com/docs/supporter) — 10,000 to 250,000 API calls/day, private lists, Watchlist, Dynamic, AI, Static, Feed, Liked, and External lists).\n\n**Key Features**\n- **Nexus List:** Syncs your pinned Watchlist plus Private, Unlisted, and Public lists (Dynamic, AI, Static, Feed, Liked, External) with 5-poster mini-coverflows and two-way editable collection descriptions.\n- **Nexus Automate & Discovery:** Search public lists, official lists, franchises, and creators, and automate Radarr downloads + watched cleanup safely on `nexus-automate` tagged items.\n- **Nexus Talk & Nexus Poster:** Request titles directly from Telegram and generate offline pure-Go collection artwork across 37 Silo languages, backed by the embedded SQLite `nexus.db` event ledger with automated daily backups.\n\n*Disclaimer: The developers of Nexus have no affiliation with MDBList.com. Always keep a backup of your Silo data — use at your own risk.*",
-          "setup_markdown": "1. Enter your **MDBList API Key (Required)** (from `mdblist.com/preferences/#api`) and **Silo Admin API Key (Required)** (from **Admin → Sign-In & Security → API Keys**) below.\n2. Open **Nexus** in the admin sidebar to fetch your lists and enable the ones you want to sync.\n3. Configure optional integrations (**TMDb**, **TheTVDB v4**, **Telegram**, **SABnzbd**, **Radarr**, **Sonarr**) directly inside **Nexus → Settings → Providers**.",
+          "summary": "Silo-first collection orchestrator — mirror and manage Silo Collections, build Nexus Shelves, request via Telegram Nexus Talk, craft Nexus Posters, and sync optional lists.",
+          "description_markdown": "**Nexus** — *Silo-First Collections & Automation*.\n\nMirrors and manages collections directly on your Silo Server (**Nexus Collections**), builds automated dynamic/static project shelves (**Nexus Shelf**), lets household members request and manage titles from Telegram (**Nexus Talk**), and renders custom collection posters (**Nexus Poster**).\n\n**Install with Silo Only — Optional Providers Included Equal**\nOnly a **Silo Admin API Key** is required at install time. Connect optional providers (**MDBList**, **Letterboxd**, **TMDb**, **TheTVDB v4**, **Radarr**, **Sonarr**, **SABnzbd**, and **Telegram**) inside **Nexus → Settings → Providers** at any time — with zero third-party tier gates.\n\n**Key Features**\n- **Nexus Collections:** Synchronize local, Silo, Letterboxd, and optional MDBList lists into Silo Collections with 5-poster mini-coverflows and editable descriptions.\n- **Nexus Shelf & Automate:** Build rule-driven dynamic or static movie/show shelves backed by local SQLite indexing and safe Arr/SABnzbd fulfillment.\n- **Nexus Talk & Nexus Poster:** Request titles directly from Telegram and generate offline pure-Go collection artwork across 37 Silo languages, backed by the embedded SQLite `nexus.db` event ledger with automated daily backups.\n\n*Disclaimer: Always keep a backup of your Silo data — use at your own risk.*",
+          "setup_markdown": "1. Enter your **Silo Admin API Key (Required)** (created in **Admin → Sign-In & Security → API Keys**) below.\n2. Open **Nexus** in the admin sidebar.\n3. Configure optional integrations (**MDBList**, **TMDb**, **TheTVDB v4**, **Telegram**, **SABnzbd**, **Radarr**, **Sonarr**) directly inside **Nexus → Settings → Providers**.",
           "homepage_url": "https://github.com/spaceabovethetrees/silo-plugins",
           "source_url": "https://github.com/spaceabovethetrees/silo-plugins",
           "support_url": "https://github.com/spaceabovethetrees/silo-plugins/issues",
@@ -255,6 +255,22 @@
                   "static_asset": false
                 },
                 {
+                  "id": "providers-mdblist-put",
+                  "method": "PUT",
+                  "path": "/api/providers/mdblist",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "providers-mdblist-test",
+                  "method": "POST",
+                  "path": "/api/providers/mdblist/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "providers-tmdb-put",
                   "method": "PUT",
                   "path": "/api/providers/tmdb",
@@ -479,6 +495,38 @@
                   "static_asset": false
                 },
                 {
+                  "id": "backups-collections-preview-get",
+                  "method": "GET",
+                  "path": "/api/backups/collections/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "backups-collections-export-post",
+                  "method": "POST",
+                  "path": "/api/backups/collections/export",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "backups-collections-inspect-post",
+                  "method": "POST",
+                  "path": "/api/backups/collections/inspect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "backups-collections-restore-post",
+                  "method": "POST",
+                  "path": "/api/backups/collections/restore",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "system-reset-db-post",
                   "method": "POST",
                   "path": "/api/system/reset-db",
@@ -698,6 +746,22 @@
                   "id": "api-v1-providers-validate-post",
                   "method": "POST",
                   "path": "/api/v1/providers/validate",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-mdblist-put",
+                  "method": "PUT",
+                  "path": "/api/v1/providers/mdblist",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-mdblist-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/mdblist/test",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1111,6 +1175,38 @@
                   "static_asset": false
                 },
                 {
+                  "id": "api-v1-backups-collections-preview-get",
+                  "method": "GET",
+                  "path": "/api/v1/backups/collections/preview",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-collections-export-post",
+                  "method": "POST",
+                  "path": "/api/v1/backups/collections/export",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-collections-inspect-post",
+                  "method": "POST",
+                  "path": "/api/v1/backups/collections/inspect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-backups-collections-restore-post",
+                  "method": "POST",
+                  "path": "/api/v1/backups/collections/restore",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
                   "id": "api-v1-shelves-silo-profiles-get",
                   "method": "GET",
                   "path": "/api/v1/shelves/silo-profiles",
@@ -1269,6 +1365,246 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "api-collections-get",
+                  "method": "GET",
+                  "path": "/api/collections",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-get",
+                  "method": "GET",
+                  "path": "/api/v1/collections",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-refresh-post",
+                  "method": "POST",
+                  "path": "/api/collections/refresh",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-refresh-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/refresh",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-adopt-all-post",
+                  "method": "POST",
+                  "path": "/api/collections/adopt-all",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-adopt-all-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/adopt-all",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-adopt-post",
+                  "method": "POST",
+                  "path": "/api/collections/{id}/adopt",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-adopt-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/{id}/adopt",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-unadopt-post",
+                  "method": "POST",
+                  "path": "/api/collections/{id}/unadopt",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-unadopt-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/{id}/unadopt",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-sync-post",
+                  "method": "POST",
+                  "path": "/api/collections/{id}/sync",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-sync-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/{id}/sync",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-poster-post",
+                  "method": "POST",
+                  "path": "/api/collections/{id}/poster",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-poster-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/{id}/poster",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-poster-revert-post",
+                  "method": "POST",
+                  "path": "/api/collections/{id}/poster/revert",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-poster-revert-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/{id}/poster/revert",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-poster-get",
+                  "method": "GET",
+                  "path": "/api/collections/{id}/poster",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-poster-get",
+                  "method": "GET",
+                  "path": "/api/v1/collections/{id}/poster",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-id-delete",
+                  "method": "DELETE",
+                  "path": "/api/collections/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-id-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/collections/{id}",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-settings-silo-collections-put",
+                  "method": "PUT",
+                  "path": "/api/settings/silo-collections",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-settings-silo-collections-put",
+                  "method": "PUT",
+                  "path": "/api/v1/settings/silo-collections",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-mdblist-account-lists-get",
+                  "method": "GET",
+                  "path": "/api/mdblist/account-lists",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-mdblist-account-lists-get",
+                  "method": "GET",
+                  "path": "/api/v1/mdblist/account-lists",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-lists-manual-post",
+                  "method": "POST",
+                  "path": "/api/lists/manual",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-manual-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/manual",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-manual-post",
+                  "method": "POST",
+                  "path": "/api/collections/manual",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-manual-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/manual",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-lists-import-post",
+                  "method": "POST",
+                  "path": "/api/lists/import",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-import-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/import",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -1285,26 +1621,6 @@
           }
         ],
         "global_config_schema": [
-          {
-            "key": "mdblist_settings",
-            "title": "MDBList API Key (Required)",
-            "description": "Personal API key from mdblist.com/preferences/#api used to read your MDBList lists, Watchlist, and Supporter status.",
-            "json_schema": "{\"type\":\"object\",\"required\":[\"mdblist_api_key\"],\"properties\":{\"mdblist_api_key\":{\"type\":\"string\",\"minLength\":1}},\"additionalProperties\":false}",
-            "required": true,
-            "admin_form": {
-              "fields": [
-                {
-                  "key": "mdblist_api_key",
-                  "label": "MDBList API Key (Required)",
-                  "description": "Personal API key from mdblist.com/preferences/#api.",
-                  "control": 3,
-                  "required": true,
-                  "secret": true
-                }
-              ],
-              "submit_label": "Save MDBList API Key"
-            }
-          },
           {
             "key": "silo_settings",
             "title": "Silo Admin API Key (Required)",
@@ -1555,6 +1871,22 @@
             "static_asset": false
           },
           {
+            "id": "providers-mdblist-put",
+            "method": "PUT",
+            "path": "/api/providers/mdblist",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "providers-mdblist-test",
+            "method": "POST",
+            "path": "/api/providers/mdblist/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "providers-tmdb-put",
             "method": "PUT",
             "path": "/api/providers/tmdb",
@@ -1779,6 +2111,38 @@
             "static_asset": false
           },
           {
+            "id": "backups-collections-preview-get",
+            "method": "GET",
+            "path": "/api/backups/collections/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "backups-collections-export-post",
+            "method": "POST",
+            "path": "/api/backups/collections/export",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "backups-collections-inspect-post",
+            "method": "POST",
+            "path": "/api/backups/collections/inspect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "backups-collections-restore-post",
+            "method": "POST",
+            "path": "/api/backups/collections/restore",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "system-reset-db-post",
             "method": "POST",
             "path": "/api/system/reset-db",
@@ -1998,6 +2362,22 @@
             "id": "api-v1-providers-validate-post",
             "method": "POST",
             "path": "/api/v1/providers/validate",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-mdblist-put",
+            "method": "PUT",
+            "path": "/api/v1/providers/mdblist",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-mdblist-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/mdblist/test",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2411,6 +2791,38 @@
             "static_asset": false
           },
           {
+            "id": "api-v1-backups-collections-preview-get",
+            "method": "GET",
+            "path": "/api/v1/backups/collections/preview",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-collections-export-post",
+            "method": "POST",
+            "path": "/api/v1/backups/collections/export",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-collections-inspect-post",
+            "method": "POST",
+            "path": "/api/v1/backups/collections/inspect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-backups-collections-restore-post",
+            "method": "POST",
+            "path": "/api/v1/backups/collections/restore",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
             "id": "api-v1-shelves-silo-profiles-get",
             "method": "GET",
             "path": "/api/v1/shelves/silo-profiles",
@@ -2569,6 +2981,246 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "api-collections-get",
+            "method": "GET",
+            "path": "/api/collections",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-get",
+            "method": "GET",
+            "path": "/api/v1/collections",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-refresh-post",
+            "method": "POST",
+            "path": "/api/collections/refresh",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-refresh-post",
+            "method": "POST",
+            "path": "/api/v1/collections/refresh",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-adopt-all-post",
+            "method": "POST",
+            "path": "/api/collections/adopt-all",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-adopt-all-post",
+            "method": "POST",
+            "path": "/api/v1/collections/adopt-all",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-adopt-post",
+            "method": "POST",
+            "path": "/api/collections/{id}/adopt",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-adopt-post",
+            "method": "POST",
+            "path": "/api/v1/collections/{id}/adopt",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-unadopt-post",
+            "method": "POST",
+            "path": "/api/collections/{id}/unadopt",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-unadopt-post",
+            "method": "POST",
+            "path": "/api/v1/collections/{id}/unadopt",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-sync-post",
+            "method": "POST",
+            "path": "/api/collections/{id}/sync",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-sync-post",
+            "method": "POST",
+            "path": "/api/v1/collections/{id}/sync",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-poster-post",
+            "method": "POST",
+            "path": "/api/collections/{id}/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-poster-post",
+            "method": "POST",
+            "path": "/api/v1/collections/{id}/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-poster-revert-post",
+            "method": "POST",
+            "path": "/api/collections/{id}/poster/revert",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-poster-revert-post",
+            "method": "POST",
+            "path": "/api/v1/collections/{id}/poster/revert",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-poster-get",
+            "method": "GET",
+            "path": "/api/collections/{id}/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-poster-get",
+            "method": "GET",
+            "path": "/api/v1/collections/{id}/poster",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-id-delete",
+            "method": "DELETE",
+            "path": "/api/collections/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-id-delete",
+            "method": "DELETE",
+            "path": "/api/v1/collections/{id}",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-settings-silo-collections-put",
+            "method": "PUT",
+            "path": "/api/settings/silo-collections",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-settings-silo-collections-put",
+            "method": "PUT",
+            "path": "/api/v1/settings/silo-collections",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-mdblist-account-lists-get",
+            "method": "GET",
+            "path": "/api/mdblist/account-lists",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-mdblist-account-lists-get",
+            "method": "GET",
+            "path": "/api/v1/mdblist/account-lists",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-lists-manual-post",
+            "method": "POST",
+            "path": "/api/lists/manual",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-manual-post",
+            "method": "POST",
+            "path": "/api/v1/lists/manual",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-manual-post",
+            "method": "POST",
+            "path": "/api/collections/manual",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-manual-post",
+            "method": "POST",
+            "path": "/api/v1/collections/manual",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-lists-import-post",
+            "method": "POST",
+            "path": "/api/lists/import",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-import-post",
+            "method": "POST",
+            "path": "/api/v1/lists/import",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -2594,20 +3246,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.8/nexus-darwin-arm64",
-          "checksum": "d2931ba4cc422589bfb115c696defe77e40931d060bb046dd6b255df14ca0189"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-darwin-arm64",
+          "checksum": "e50dcfd15aab002b052596e57eee6d60d0f16844ebf1d770efde8ae0cd646aae"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.8/nexus-linux-amd64",
-          "checksum": "1231263f182ff8ef699f885e6058801f40038109c6651cbcc3138b0e489869c8"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-linux-amd64",
+          "checksum": "1855020c5a3ac19db45e965c4bc27486f935156c796887bbae83d2a7dec4c960"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.8/nexus-linux-arm64",
-          "checksum": "9839d538235e5d52dfdb55f537c1a50fa5999a49bc6e6ce0bee0fbb9d34de896"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-linux-arm64",
+          "checksum": "11a07afd131d2e9a8e481e8717ef9d0ec555a56982ed6c4c84d80df7bd00585c"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v1.8.0-beta.8/nexus-windows-amd64.exe",
-          "checksum": "407224a3a51551034402a97fcfd489acc0e7a5ef09551c9eec792dd7d6027319"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-windows-amd64.exe",
+          "checksum": "3c0179d530887dae1cc25ae513c0964ea3535534c0f5e5b9c16a00ac3aab9fd4"
         }
       }
     }
