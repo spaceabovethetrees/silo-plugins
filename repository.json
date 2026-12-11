@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "2.0.0-beta.1",
-        "checksum": "1855020c5a3ac19db45e965c4bc27486f935156c796887bbae83d2a7dec4c960",
+        "version": "2.0.0-beta.2",
+        "checksum": "594f6e669fc542773cf15b452be286048b961c8d1b16d4197e6fbb46b7032be1",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -575,17 +575,17 @@
                   "static_asset": false
                 },
                 {
-                  "id": "poster-templates-delete",
+                  "id": "poster-templates-wildcard-delete",
                   "method": "DELETE",
-                  "path": "/api/poster/templates/{id}",
+                  "path": "/api/poster/templates/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "poster-templates-default-post",
+                  "id": "poster-templates-wildcard-post",
                   "method": "POST",
-                  "path": "/api/poster/templates/{id}/default",
+                  "path": "/api/poster/templates/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1047,17 +1047,17 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-poster-templates-id-delete",
+                  "id": "api-v1-poster-templates-wildcard-delete",
                   "method": "DELETE",
-                  "path": "/api/v1/poster/templates/{id}",
+                  "path": "/api/v1/poster/templates/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-poster-templates-id-default-post",
+                  "id": "api-v1-poster-templates-wildcard-post",
                   "method": "POST",
-                  "path": "/api/v1/poster/templates/{id}/default",
+                  "path": "/api/v1/poster/templates/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1271,17 +1271,17 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-shelves-id-get",
+                  "id": "api-v1-shelves-wildcard-get",
                   "method": "GET",
-                  "path": "/api/v1/shelves/{id}",
+                  "path": "/api/v1/shelves/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-shelves-id-delete",
+                  "id": "api-v1-shelves-wildcard-delete",
                   "method": "DELETE",
-                  "path": "/api/v1/shelves/{id}",
+                  "path": "/api/v1/shelves/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1303,9 +1303,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-shelves-id-put",
+                  "id": "api-v1-shelves-wildcard-put",
                   "method": "PUT",
-                  "path": "/api/v1/shelves/{id}",
+                  "path": "/api/v1/shelves/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1351,17 +1351,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-shelves-id-run-post",
+                  "id": "api-v1-shelves-wildcard-post",
                   "method": "POST",
-                  "path": "/api/v1/shelves/{id}/run",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-shelves-id-pause-post",
-                  "method": "POST",
-                  "path": "/api/v1/shelves/{id}/pause",
+                  "path": "/api/v1/shelves/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1415,113 +1407,81 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-id-adopt-post",
-                  "method": "POST",
-                  "path": "/api/collections/{id}/adopt",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-collections-id-adopt-post",
-                  "method": "POST",
-                  "path": "/api/v1/collections/{id}/adopt",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-id-unadopt-post",
-                  "method": "POST",
-                  "path": "/api/collections/{id}/unadopt",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-collections-id-unadopt-post",
-                  "method": "POST",
-                  "path": "/api/v1/collections/{id}/unadopt",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-id-sync-post",
-                  "method": "POST",
-                  "path": "/api/collections/{id}/sync",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-collections-id-sync-post",
-                  "method": "POST",
-                  "path": "/api/v1/collections/{id}/sync",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-id-poster-post",
-                  "method": "POST",
-                  "path": "/api/collections/{id}/poster",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-collections-id-poster-post",
-                  "method": "POST",
-                  "path": "/api/v1/collections/{id}/poster",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-id-poster-revert-post",
-                  "method": "POST",
-                  "path": "/api/collections/{id}/poster/revert",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-v1-collections-id-poster-revert-post",
-                  "method": "POST",
-                  "path": "/api/v1/collections/{id}/poster/revert",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-id-poster-get",
+                  "id": "api-collections-wildcard-get",
                   "method": "GET",
-                  "path": "/api/collections/{id}/poster",
+                  "path": "/api/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-collections-id-poster-get",
+                  "id": "api-v1-collections-wildcard-get",
                   "method": "GET",
-                  "path": "/api/v1/collections/{id}/poster",
+                  "path": "/api/v1/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-id-delete",
-                  "method": "DELETE",
-                  "path": "/api/collections/{id}",
+                  "id": "api-collections-wildcard-post",
+                  "method": "POST",
+                  "path": "/api/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
                 },
                 {
-                  "id": "api-v1-collections-id-delete",
+                  "id": "api-v1-collections-wildcard-post",
+                  "method": "POST",
+                  "path": "/api/v1/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-wildcard-put",
+                  "method": "PUT",
+                  "path": "/api/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-wildcard-put",
+                  "method": "PUT",
+                  "path": "/api/v1/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-wildcard-patch",
+                  "method": "PATCH",
+                  "path": "/api/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-wildcard-patch",
+                  "method": "PATCH",
+                  "path": "/api/v1/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-collections-wildcard-delete",
                   "method": "DELETE",
-                  "path": "/api/v1/collections/{id}",
+                  "path": "/api/collections/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-collections-wildcard-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1605,6 +1565,70 @@
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
+                },
+                {
+                  "id": "api-lists-wildcard-get",
+                  "method": "GET",
+                  "path": "/api/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-wildcard-get",
+                  "method": "GET",
+                  "path": "/api/v1/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-lists-wildcard-post",
+                  "method": "POST",
+                  "path": "/api/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-wildcard-post",
+                  "method": "POST",
+                  "path": "/api/v1/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-lists-wildcard-patch",
+                  "method": "PATCH",
+                  "path": "/api/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-wildcard-patch",
+                  "method": "PATCH",
+                  "path": "/api/v1/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-lists-wildcard-delete",
+                  "method": "DELETE",
+                  "path": "/api/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-lists-wildcard-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
                 }
               ]
             }
@@ -1632,7 +1656,6 @@
                 {
                   "key": "silo_api_key",
                   "label": "Silo Admin API Key (Required)",
-                  "description": "Administrator API key created in Admin → Sign-In & Security → API Keys.",
                   "control": 3,
                   "required": true,
                   "secret": true
@@ -2191,17 +2214,17 @@
             "static_asset": false
           },
           {
-            "id": "poster-templates-delete",
+            "id": "poster-templates-wildcard-delete",
             "method": "DELETE",
-            "path": "/api/poster/templates/{id}",
+            "path": "/api/poster/templates/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "poster-templates-default-post",
+            "id": "poster-templates-wildcard-post",
             "method": "POST",
-            "path": "/api/poster/templates/{id}/default",
+            "path": "/api/poster/templates/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2663,17 +2686,17 @@
             "static_asset": false
           },
           {
-            "id": "api-v1-poster-templates-id-delete",
+            "id": "api-v1-poster-templates-wildcard-delete",
             "method": "DELETE",
-            "path": "/api/v1/poster/templates/{id}",
+            "path": "/api/v1/poster/templates/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "api-v1-poster-templates-id-default-post",
+            "id": "api-v1-poster-templates-wildcard-post",
             "method": "POST",
-            "path": "/api/v1/poster/templates/{id}/default",
+            "path": "/api/v1/poster/templates/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2887,17 +2910,17 @@
             "static_asset": false
           },
           {
-            "id": "api-v1-shelves-id-get",
+            "id": "api-v1-shelves-wildcard-get",
             "method": "GET",
-            "path": "/api/v1/shelves/{id}",
+            "path": "/api/v1/shelves/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "api-v1-shelves-id-delete",
+            "id": "api-v1-shelves-wildcard-delete",
             "method": "DELETE",
-            "path": "/api/v1/shelves/{id}",
+            "path": "/api/v1/shelves/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2919,9 +2942,9 @@
             "static_asset": false
           },
           {
-            "id": "api-v1-shelves-id-put",
+            "id": "api-v1-shelves-wildcard-put",
             "method": "PUT",
-            "path": "/api/v1/shelves/{id}",
+            "path": "/api/v1/shelves/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2967,17 +2990,9 @@
             "static_asset": false
           },
           {
-            "id": "api-v1-shelves-id-run-post",
+            "id": "api-v1-shelves-wildcard-post",
             "method": "POST",
-            "path": "/api/v1/shelves/{id}/run",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-shelves-id-pause-post",
-            "method": "POST",
-            "path": "/api/v1/shelves/{id}/pause",
+            "path": "/api/v1/shelves/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3031,113 +3046,81 @@
             "static_asset": false
           },
           {
-            "id": "api-collections-id-adopt-post",
-            "method": "POST",
-            "path": "/api/collections/{id}/adopt",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-collections-id-adopt-post",
-            "method": "POST",
-            "path": "/api/v1/collections/{id}/adopt",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-id-unadopt-post",
-            "method": "POST",
-            "path": "/api/collections/{id}/unadopt",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-collections-id-unadopt-post",
-            "method": "POST",
-            "path": "/api/v1/collections/{id}/unadopt",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-id-sync-post",
-            "method": "POST",
-            "path": "/api/collections/{id}/sync",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-collections-id-sync-post",
-            "method": "POST",
-            "path": "/api/v1/collections/{id}/sync",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-id-poster-post",
-            "method": "POST",
-            "path": "/api/collections/{id}/poster",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-collections-id-poster-post",
-            "method": "POST",
-            "path": "/api/v1/collections/{id}/poster",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-id-poster-revert-post",
-            "method": "POST",
-            "path": "/api/collections/{id}/poster/revert",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-v1-collections-id-poster-revert-post",
-            "method": "POST",
-            "path": "/api/v1/collections/{id}/poster/revert",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-id-poster-get",
+            "id": "api-collections-wildcard-get",
             "method": "GET",
-            "path": "/api/collections/{id}/poster",
+            "path": "/api/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "api-v1-collections-id-poster-get",
+            "id": "api-v1-collections-wildcard-get",
             "method": "GET",
-            "path": "/api/v1/collections/{id}/poster",
+            "path": "/api/v1/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "api-collections-id-delete",
-            "method": "DELETE",
-            "path": "/api/collections/{id}",
+            "id": "api-collections-wildcard-post",
+            "method": "POST",
+            "path": "/api/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
           },
           {
-            "id": "api-v1-collections-id-delete",
+            "id": "api-v1-collections-wildcard-post",
+            "method": "POST",
+            "path": "/api/v1/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-wildcard-put",
+            "method": "PUT",
+            "path": "/api/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-wildcard-put",
+            "method": "PUT",
+            "path": "/api/v1/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-wildcard-patch",
+            "method": "PATCH",
+            "path": "/api/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-wildcard-patch",
+            "method": "PATCH",
+            "path": "/api/v1/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-collections-wildcard-delete",
             "method": "DELETE",
-            "path": "/api/v1/collections/{id}",
+            "path": "/api/collections/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-collections-wildcard-delete",
+            "method": "DELETE",
+            "path": "/api/v1/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3221,6 +3204,70 @@
             "access": "admin",
             "navigable": false,
             "static_asset": false
+          },
+          {
+            "id": "api-lists-wildcard-get",
+            "method": "GET",
+            "path": "/api/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-wildcard-get",
+            "method": "GET",
+            "path": "/api/v1/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-lists-wildcard-post",
+            "method": "POST",
+            "path": "/api/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-wildcard-post",
+            "method": "POST",
+            "path": "/api/v1/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-lists-wildcard-patch",
+            "method": "PATCH",
+            "path": "/api/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-wildcard-patch",
+            "method": "PATCH",
+            "path": "/api/v1/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-lists-wildcard-delete",
+            "method": "DELETE",
+            "path": "/api/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-lists-wildcard-delete",
+            "method": "DELETE",
+            "path": "/api/v1/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
           }
         ],
         "supported_platforms": [
@@ -3246,20 +3293,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-darwin-arm64",
-          "checksum": "e50dcfd15aab002b052596e57eee6d60d0f16844ebf1d770efde8ae0cd646aae"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-darwin-arm64",
+          "checksum": "fc4fbe68ec95e361ca0a87d320e4d13ed2f2eabed323c50a7fe17a522336be42"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-linux-amd64",
-          "checksum": "1855020c5a3ac19db45e965c4bc27486f935156c796887bbae83d2a7dec4c960"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-linux-amd64",
+          "checksum": "594f6e669fc542773cf15b452be286048b961c8d1b16d4197e6fbb46b7032be1"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-linux-arm64",
-          "checksum": "11a07afd131d2e9a8e481e8717ef9d0ec555a56982ed6c4c84d80df7bd00585c"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-linux-arm64",
+          "checksum": "94f4016182fcb3b74f09b207f9105d81bfdee7339cc7508b5e385758714f7262"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.1/nexus-windows-amd64.exe",
-          "checksum": "3c0179d530887dae1cc25ae513c0964ea3535534c0f5e5b9c16a00ac3aab9fd4"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-windows-amd64.exe",
+          "checksum": "7e0ffbd324a411fc811e340a38cdbfc2e826c212a83e58ab8da2fe51a8c16f42"
         }
       }
     }
