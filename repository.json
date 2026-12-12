@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "2.0.0-beta.2",
-        "checksum": "594f6e669fc542773cf15b452be286048b961c8d1b16d4197e6fbb46b7032be1",
+        "version": "2.1.0-beta.1",
+        "checksum": "af7e8cc70d6200508e0d0ddf706c2400f175cb1300698dde75e50a602f5266a7",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -37,566 +37,10 @@
                   "navigation_kind": "admin"
                 },
                 {
-                  "id": "state",
-                  "method": "GET",
-                  "path": "/api/state",
-                  "access": "admin"
-                },
-                {
-                  "id": "rules",
-                  "method": "PUT",
-                  "path": "/api/rules",
-                  "access": "admin"
-                },
-                {
-                  "id": "rules-post",
-                  "method": "POST",
-                  "path": "/api/rules",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "rules-patch",
-                  "method": "PATCH",
-                  "path": "/api/rules",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "locales",
                   "method": "GET",
                   "path": "/locales/*",
                   "access": "admin"
-                },
-                {
-                  "id": "logs-get",
-                  "method": "GET",
-                  "path": "/api/logs",
-                  "access": "admin"
-                },
-                {
-                  "id": "logs-del",
-                  "method": "DELETE",
-                  "path": "/api/logs",
-                  "access": "admin"
-                },
-                {
-                  "id": "col-del",
-                  "method": "POST",
-                  "path": "/api/delete-collection",
-                  "access": "admin"
-                },
-                {
-                  "id": "settings-put",
-                  "method": "PUT",
-                  "path": "/api/settings",
-                  "access": "admin"
-                },
-                {
-                  "id": "ping-get",
-                  "method": "GET",
-                  "path": "/api/ping",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "settings-datetime-put",
-                  "method": "PUT",
-                  "path": "/api/settings/datetime",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "settings-general-put",
-                  "method": "PUT",
-                  "path": "/api/settings/general",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "logs-anon",
-                  "method": "GET",
-                  "path": "/api/logs/anonymized",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "changelog",
-                  "method": "GET",
-                  "path": "/api/changelog",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-discover",
-                  "method": "GET",
-                  "path": "/api/mdblist/discover",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-like",
-                  "method": "POST",
-                  "path": "/api/mdblist/like",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-unlike",
-                  "method": "POST",
-                  "path": "/api/mdblist/unlike",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "mdblist-open-get",
-                  "method": "GET",
-                  "path": "/api/mdblist/open",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-preview-get",
-                  "method": "GET",
-                  "path": "/api/poster/preview",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-preview-post",
-                  "method": "POST",
-                  "path": "/api/poster/preview",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-settings-put",
-                  "method": "PUT",
-                  "path": "/api/poster/settings",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-artwork-get",
-                  "method": "GET",
-                  "path": "/api/poster/artwork",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-extract-colors-post",
-                  "method": "POST",
-                  "path": "/api/poster/extract-colors",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-delete",
-                  "method": "DELETE",
-                  "path": "/api/poster",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-emoji-get",
-                  "method": "GET",
-                  "path": "/api/poster/emoji",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": true
-                },
-                {
-                  "id": "tmdb-settings-put",
-                  "method": "PUT",
-                  "path": "/api/tmdb/settings",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "tmdb-search-get",
-                  "method": "GET",
-                  "path": "/api/tmdb/search",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "tmdb-title-posters-get",
-                  "method": "GET",
-                  "path": "/api/tmdb/title-posters",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "credentials-validate",
-                  "method": "POST",
-                  "path": "/api/credentials/validate",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-mdblist-put",
-                  "method": "PUT",
-                  "path": "/api/providers/mdblist",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-mdblist-test",
-                  "method": "POST",
-                  "path": "/api/providers/mdblist/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-tmdb-put",
-                  "method": "PUT",
-                  "path": "/api/providers/tmdb",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-tmdb-test",
-                  "method": "POST",
-                  "path": "/api/providers/tmdb/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-tvdb-put",
-                  "method": "PUT",
-                  "path": "/api/providers/tvdb",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "providers-tvdb-test",
-                  "method": "POST",
-                  "path": "/api/providers/tvdb/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-catalog-get",
-                  "method": "GET",
-                  "path": "/api/poster/catalog",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-logo-get",
-                  "method": "GET",
-                  "path": "/api/telegram/logo",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-connect-post",
-                  "method": "POST",
-                  "path": "/api/telegram/connect",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-disconnect-post",
-                  "method": "POST",
-                  "path": "/api/telegram/disconnect",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-pairing-start-post",
-                  "method": "POST",
-                  "path": "/api/telegram/pairing/start",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-qr-get",
-                  "method": "GET",
-                  "path": "/api/telegram/qr",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-chats-delete",
-                  "method": "DELETE",
-                  "path": "/api/telegram/chats",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "telegram-test-post",
-                  "method": "POST",
-                  "path": "/api/telegram/test",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-config-put",
-                  "method": "PUT",
-                  "path": "/api/nexus-talk/config",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-shelf-get",
-                  "method": "GET",
-                  "path": "/api/nexus-talk/shelf",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-shelf-keep-post",
-                  "method": "POST",
-                  "path": "/api/nexus-talk/shelf/keep",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-shelf-delete-post",
-                  "method": "POST",
-                  "path": "/api/nexus-talk/shelf/delete",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-presets-post",
-                  "method": "POST",
-                  "path": "/api/nexus-talk/presets",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-presets-put",
-                  "method": "PUT",
-                  "path": "/api/nexus-talk/presets",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-presets-delete",
-                  "method": "DELETE",
-                  "path": "/api/nexus-talk/presets",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "nexus-talk-presets-reorder-post",
-                  "method": "POST",
-                  "path": "/api/nexus-talk/presets/reorder",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "events-get",
-                  "method": "GET",
-                  "path": "/api/events",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "statistics-get",
-                  "method": "GET",
-                  "path": "/api/statistics",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "audit-log-get",
-                  "method": "GET",
-                  "path": "/api/audit-log",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-get",
-                  "method": "GET",
-                  "path": "/api/backups",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-now-post",
-                  "method": "POST",
-                  "path": "/api/backups/now",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-download-get",
-                  "method": "GET",
-                  "path": "/api/backups/download",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-restore-post",
-                  "method": "POST",
-                  "path": "/api/backups/restore",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-delete",
-                  "method": "DELETE",
-                  "path": "/api/backups",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-collections-preview-get",
-                  "method": "GET",
-                  "path": "/api/backups/collections/preview",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-collections-export-post",
-                  "method": "POST",
-                  "path": "/api/backups/collections/export",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-collections-inspect-post",
-                  "method": "POST",
-                  "path": "/api/backups/collections/inspect",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "backups-collections-restore-post",
-                  "method": "POST",
-                  "path": "/api/backups/collections/restore",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "system-reset-db-post",
-                  "method": "POST",
-                  "path": "/api/system/reset-db",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "system-factory-reset-post",
-                  "method": "POST",
-                  "path": "/api/system/factory-reset",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poll-get",
-                  "method": "GET",
-                  "path": "/api/poll",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "logs-export-get",
-                  "method": "GET",
-                  "path": "/api/logs/export",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-studio-get",
-                  "method": "GET",
-                  "path": "/api/poster/studio",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-templates-post",
-                  "method": "POST",
-                  "path": "/api/poster/templates",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-templates-wildcard-delete",
-                  "method": "DELETE",
-                  "path": "/api/poster/templates/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "poster-templates-wildcard-post",
-                  "method": "POST",
-                  "path": "/api/poster/templates/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "maintenance-sync-post",
-                  "method": "POST",
-                  "path": "/api/maintenance/sync",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
                 },
                 {
                   "id": "api-v1-system-ping-get",
@@ -794,6 +238,54 @@
                   "id": "api-v1-providers-tvdb-test-post",
                   "method": "POST",
                   "path": "/api/v1/providers/tvdb/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-silo-test-post",
+                  "method": "POST",
+                  "path": "/api/v1/providers/silo/test",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-mdblist-lists-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/mdblist/lists",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-mdblist-discover-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/mdblist/discover",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-mdblist-lists-wildcard-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/mdblist/lists/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-providers-thetvdb-lists-get",
+                  "method": "GET",
+                  "path": "/api/v1/providers/thetvdb/lists",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-catalog-search-get",
+                  "method": "GET",
+                  "path": "/api/v1/catalog/search",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1058,6 +550,54 @@
                   "id": "api-v1-poster-templates-wildcard-post",
                   "method": "POST",
                   "path": "/api/v1/poster/templates/*",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-logo",
+                  "method": "GET",
+                  "path": "/api/v1/talk/telegram/logo",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-connect",
+                  "method": "POST",
+                  "path": "/api/v1/talk/telegram/connect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-disconnect",
+                  "method": "POST",
+                  "path": "/api/v1/talk/telegram/disconnect",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-pairing-start",
+                  "method": "POST",
+                  "path": "/api/v1/talk/telegram/pairing/start",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-qr",
+                  "method": "GET",
+                  "path": "/api/v1/talk/telegram/qr",
+                  "access": "admin",
+                  "navigable": false,
+                  "static_asset": false
+                },
+                {
+                  "id": "api-v1-talk-telegram-chats-delete",
+                  "method": "DELETE",
+                  "path": "/api/v1/talk/telegram/chats",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1359,25 +899,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-get",
-                  "method": "GET",
-                  "path": "/api/collections",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-collections-get",
                   "method": "GET",
                   "path": "/api/v1/collections",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-refresh-post",
-                  "method": "POST",
-                  "path": "/api/collections/refresh",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1391,25 +915,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-adopt-all-post",
-                  "method": "POST",
-                  "path": "/api/collections/adopt-all",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-collections-adopt-all-post",
                   "method": "POST",
                   "path": "/api/v1/collections/adopt-all",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-wildcard-get",
-                  "method": "GET",
-                  "path": "/api/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1423,25 +931,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-wildcard-post",
-                  "method": "POST",
-                  "path": "/api/collections/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-collections-wildcard-post",
                   "method": "POST",
                   "path": "/api/v1/collections/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-wildcard-put",
-                  "method": "PUT",
-                  "path": "/api/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1455,25 +947,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-collections-wildcard-patch",
-                  "method": "PATCH",
-                  "path": "/api/collections/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-collections-wildcard-patch",
                   "method": "PATCH",
                   "path": "/api/v1/collections/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-wildcard-delete",
-                  "method": "DELETE",
-                  "path": "/api/collections/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1487,25 +963,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-settings-silo-collections-put",
-                  "method": "PUT",
-                  "path": "/api/settings/silo-collections",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-settings-silo-collections-put",
                   "method": "PUT",
                   "path": "/api/v1/settings/silo-collections",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-mdblist-account-lists-get",
-                  "method": "GET",
-                  "path": "/api/mdblist/account-lists",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1519,25 +979,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-lists-manual-post",
-                  "method": "POST",
-                  "path": "/api/lists/manual",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-lists-manual-post",
                   "method": "POST",
                   "path": "/api/v1/lists/manual",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-collections-manual-post",
-                  "method": "POST",
-                  "path": "/api/collections/manual",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1551,25 +995,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-lists-import-post",
-                  "method": "POST",
-                  "path": "/api/lists/import",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-lists-import-post",
                   "method": "POST",
                   "path": "/api/v1/lists/import",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-lists-wildcard-get",
-                  "method": "GET",
-                  "path": "/api/lists/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1583,14 +1011,6 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-lists-wildcard-post",
-                  "method": "POST",
-                  "path": "/api/lists/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-lists-wildcard-post",
                   "method": "POST",
                   "path": "/api/v1/lists/*",
@@ -1599,25 +1019,9 @@
                   "static_asset": false
                 },
                 {
-                  "id": "api-lists-wildcard-patch",
-                  "method": "PATCH",
-                  "path": "/api/lists/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
                   "id": "api-v1-lists-wildcard-patch",
                   "method": "PATCH",
                   "path": "/api/v1/lists/*",
-                  "access": "admin",
-                  "navigable": false,
-                  "static_asset": false
-                },
-                {
-                  "id": "api-lists-wildcard-delete",
-                  "method": "DELETE",
-                  "path": "/api/lists/*",
                   "access": "admin",
                   "navigable": false,
                   "static_asset": false
@@ -1676,566 +1080,10 @@
             "navigation_kind": "admin"
           },
           {
-            "id": "state",
-            "method": "GET",
-            "path": "/api/state",
-            "access": "admin"
-          },
-          {
-            "id": "rules",
-            "method": "PUT",
-            "path": "/api/rules",
-            "access": "admin"
-          },
-          {
-            "id": "rules-post",
-            "method": "POST",
-            "path": "/api/rules",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "rules-patch",
-            "method": "PATCH",
-            "path": "/api/rules",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "locales",
             "method": "GET",
             "path": "/locales/*",
             "access": "admin"
-          },
-          {
-            "id": "logs-get",
-            "method": "GET",
-            "path": "/api/logs",
-            "access": "admin"
-          },
-          {
-            "id": "logs-del",
-            "method": "DELETE",
-            "path": "/api/logs",
-            "access": "admin"
-          },
-          {
-            "id": "col-del",
-            "method": "POST",
-            "path": "/api/delete-collection",
-            "access": "admin"
-          },
-          {
-            "id": "settings-put",
-            "method": "PUT",
-            "path": "/api/settings",
-            "access": "admin"
-          },
-          {
-            "id": "ping-get",
-            "method": "GET",
-            "path": "/api/ping",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "settings-datetime-put",
-            "method": "PUT",
-            "path": "/api/settings/datetime",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "settings-general-put",
-            "method": "PUT",
-            "path": "/api/settings/general",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "logs-anon",
-            "method": "GET",
-            "path": "/api/logs/anonymized",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "changelog",
-            "method": "GET",
-            "path": "/api/changelog",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "mdblist-discover",
-            "method": "GET",
-            "path": "/api/mdblist/discover",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "mdblist-like",
-            "method": "POST",
-            "path": "/api/mdblist/like",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "mdblist-unlike",
-            "method": "POST",
-            "path": "/api/mdblist/unlike",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "mdblist-open-get",
-            "method": "GET",
-            "path": "/api/mdblist/open",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-preview-get",
-            "method": "GET",
-            "path": "/api/poster/preview",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-preview-post",
-            "method": "POST",
-            "path": "/api/poster/preview",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-settings-put",
-            "method": "PUT",
-            "path": "/api/poster/settings",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-artwork-get",
-            "method": "GET",
-            "path": "/api/poster/artwork",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-extract-colors-post",
-            "method": "POST",
-            "path": "/api/poster/extract-colors",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-delete",
-            "method": "DELETE",
-            "path": "/api/poster",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-emoji-get",
-            "method": "GET",
-            "path": "/api/poster/emoji",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": true
-          },
-          {
-            "id": "tmdb-settings-put",
-            "method": "PUT",
-            "path": "/api/tmdb/settings",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "tmdb-search-get",
-            "method": "GET",
-            "path": "/api/tmdb/search",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "tmdb-title-posters-get",
-            "method": "GET",
-            "path": "/api/tmdb/title-posters",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "credentials-validate",
-            "method": "POST",
-            "path": "/api/credentials/validate",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-mdblist-put",
-            "method": "PUT",
-            "path": "/api/providers/mdblist",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-mdblist-test",
-            "method": "POST",
-            "path": "/api/providers/mdblist/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-tmdb-put",
-            "method": "PUT",
-            "path": "/api/providers/tmdb",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-tmdb-test",
-            "method": "POST",
-            "path": "/api/providers/tmdb/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-tvdb-put",
-            "method": "PUT",
-            "path": "/api/providers/tvdb",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "providers-tvdb-test",
-            "method": "POST",
-            "path": "/api/providers/tvdb/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-catalog-get",
-            "method": "GET",
-            "path": "/api/poster/catalog",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-logo-get",
-            "method": "GET",
-            "path": "/api/telegram/logo",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-connect-post",
-            "method": "POST",
-            "path": "/api/telegram/connect",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-disconnect-post",
-            "method": "POST",
-            "path": "/api/telegram/disconnect",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-pairing-start-post",
-            "method": "POST",
-            "path": "/api/telegram/pairing/start",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-qr-get",
-            "method": "GET",
-            "path": "/api/telegram/qr",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-chats-delete",
-            "method": "DELETE",
-            "path": "/api/telegram/chats",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "telegram-test-post",
-            "method": "POST",
-            "path": "/api/telegram/test",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-config-put",
-            "method": "PUT",
-            "path": "/api/nexus-talk/config",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-shelf-get",
-            "method": "GET",
-            "path": "/api/nexus-talk/shelf",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-shelf-keep-post",
-            "method": "POST",
-            "path": "/api/nexus-talk/shelf/keep",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-shelf-delete-post",
-            "method": "POST",
-            "path": "/api/nexus-talk/shelf/delete",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-presets-post",
-            "method": "POST",
-            "path": "/api/nexus-talk/presets",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-presets-put",
-            "method": "PUT",
-            "path": "/api/nexus-talk/presets",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-presets-delete",
-            "method": "DELETE",
-            "path": "/api/nexus-talk/presets",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "nexus-talk-presets-reorder-post",
-            "method": "POST",
-            "path": "/api/nexus-talk/presets/reorder",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "events-get",
-            "method": "GET",
-            "path": "/api/events",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "statistics-get",
-            "method": "GET",
-            "path": "/api/statistics",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "audit-log-get",
-            "method": "GET",
-            "path": "/api/audit-log",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-get",
-            "method": "GET",
-            "path": "/api/backups",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-now-post",
-            "method": "POST",
-            "path": "/api/backups/now",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-download-get",
-            "method": "GET",
-            "path": "/api/backups/download",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-restore-post",
-            "method": "POST",
-            "path": "/api/backups/restore",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-delete",
-            "method": "DELETE",
-            "path": "/api/backups",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-collections-preview-get",
-            "method": "GET",
-            "path": "/api/backups/collections/preview",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-collections-export-post",
-            "method": "POST",
-            "path": "/api/backups/collections/export",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-collections-inspect-post",
-            "method": "POST",
-            "path": "/api/backups/collections/inspect",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "backups-collections-restore-post",
-            "method": "POST",
-            "path": "/api/backups/collections/restore",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "system-reset-db-post",
-            "method": "POST",
-            "path": "/api/system/reset-db",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "system-factory-reset-post",
-            "method": "POST",
-            "path": "/api/system/factory-reset",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poll-get",
-            "method": "GET",
-            "path": "/api/poll",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "logs-export-get",
-            "method": "GET",
-            "path": "/api/logs/export",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-studio-get",
-            "method": "GET",
-            "path": "/api/poster/studio",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-templates-post",
-            "method": "POST",
-            "path": "/api/poster/templates",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-templates-wildcard-delete",
-            "method": "DELETE",
-            "path": "/api/poster/templates/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "poster-templates-wildcard-post",
-            "method": "POST",
-            "path": "/api/poster/templates/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "maintenance-sync-post",
-            "method": "POST",
-            "path": "/api/maintenance/sync",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
           },
           {
             "id": "api-v1-system-ping-get",
@@ -2433,6 +1281,54 @@
             "id": "api-v1-providers-tvdb-test-post",
             "method": "POST",
             "path": "/api/v1/providers/tvdb/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-silo-test-post",
+            "method": "POST",
+            "path": "/api/v1/providers/silo/test",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-mdblist-lists-get",
+            "method": "GET",
+            "path": "/api/v1/providers/mdblist/lists",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-mdblist-discover-get",
+            "method": "GET",
+            "path": "/api/v1/providers/mdblist/discover",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-mdblist-lists-wildcard-get",
+            "method": "GET",
+            "path": "/api/v1/providers/mdblist/lists/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-providers-thetvdb-lists-get",
+            "method": "GET",
+            "path": "/api/v1/providers/thetvdb/lists",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-catalog-search-get",
+            "method": "GET",
+            "path": "/api/v1/catalog/search",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2697,6 +1593,54 @@
             "id": "api-v1-poster-templates-wildcard-post",
             "method": "POST",
             "path": "/api/v1/poster/templates/*",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-logo",
+            "method": "GET",
+            "path": "/api/v1/talk/telegram/logo",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-connect",
+            "method": "POST",
+            "path": "/api/v1/talk/telegram/connect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-disconnect",
+            "method": "POST",
+            "path": "/api/v1/talk/telegram/disconnect",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-pairing-start",
+            "method": "POST",
+            "path": "/api/v1/talk/telegram/pairing/start",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-qr",
+            "method": "GET",
+            "path": "/api/v1/talk/telegram/qr",
+            "access": "admin",
+            "navigable": false,
+            "static_asset": false
+          },
+          {
+            "id": "api-v1-talk-telegram-chats-delete",
+            "method": "DELETE",
+            "path": "/api/v1/talk/telegram/chats",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -2998,25 +1942,9 @@
             "static_asset": false
           },
           {
-            "id": "api-collections-get",
-            "method": "GET",
-            "path": "/api/collections",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-collections-get",
             "method": "GET",
             "path": "/api/v1/collections",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-refresh-post",
-            "method": "POST",
-            "path": "/api/collections/refresh",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3030,25 +1958,9 @@
             "static_asset": false
           },
           {
-            "id": "api-collections-adopt-all-post",
-            "method": "POST",
-            "path": "/api/collections/adopt-all",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-collections-adopt-all-post",
             "method": "POST",
             "path": "/api/v1/collections/adopt-all",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-wildcard-get",
-            "method": "GET",
-            "path": "/api/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3062,25 +1974,9 @@
             "static_asset": false
           },
           {
-            "id": "api-collections-wildcard-post",
-            "method": "POST",
-            "path": "/api/collections/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-collections-wildcard-post",
             "method": "POST",
             "path": "/api/v1/collections/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-wildcard-put",
-            "method": "PUT",
-            "path": "/api/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3094,25 +1990,9 @@
             "static_asset": false
           },
           {
-            "id": "api-collections-wildcard-patch",
-            "method": "PATCH",
-            "path": "/api/collections/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-collections-wildcard-patch",
             "method": "PATCH",
             "path": "/api/v1/collections/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-wildcard-delete",
-            "method": "DELETE",
-            "path": "/api/collections/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3126,25 +2006,9 @@
             "static_asset": false
           },
           {
-            "id": "api-settings-silo-collections-put",
-            "method": "PUT",
-            "path": "/api/settings/silo-collections",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-settings-silo-collections-put",
             "method": "PUT",
             "path": "/api/v1/settings/silo-collections",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-mdblist-account-lists-get",
-            "method": "GET",
-            "path": "/api/mdblist/account-lists",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3158,25 +2022,9 @@
             "static_asset": false
           },
           {
-            "id": "api-lists-manual-post",
-            "method": "POST",
-            "path": "/api/lists/manual",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-lists-manual-post",
             "method": "POST",
             "path": "/api/v1/lists/manual",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-collections-manual-post",
-            "method": "POST",
-            "path": "/api/collections/manual",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3190,25 +2038,9 @@
             "static_asset": false
           },
           {
-            "id": "api-lists-import-post",
-            "method": "POST",
-            "path": "/api/lists/import",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-lists-import-post",
             "method": "POST",
             "path": "/api/v1/lists/import",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-lists-wildcard-get",
-            "method": "GET",
-            "path": "/api/lists/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3222,14 +2054,6 @@
             "static_asset": false
           },
           {
-            "id": "api-lists-wildcard-post",
-            "method": "POST",
-            "path": "/api/lists/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-lists-wildcard-post",
             "method": "POST",
             "path": "/api/v1/lists/*",
@@ -3238,25 +2062,9 @@
             "static_asset": false
           },
           {
-            "id": "api-lists-wildcard-patch",
-            "method": "PATCH",
-            "path": "/api/lists/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
             "id": "api-v1-lists-wildcard-patch",
             "method": "PATCH",
             "path": "/api/v1/lists/*",
-            "access": "admin",
-            "navigable": false,
-            "static_asset": false
-          },
-          {
-            "id": "api-lists-wildcard-delete",
-            "method": "DELETE",
-            "path": "/api/lists/*",
             "access": "admin",
             "navigable": false,
             "static_asset": false
@@ -3293,20 +2101,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-darwin-arm64",
-          "checksum": "fc4fbe68ec95e361ca0a87d320e4d13ed2f2eabed323c50a7fe17a522336be42"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-darwin-arm64",
+          "checksum": "b7f5ae1691515adc04018df7b82222c57638af1fc2c6780288afd59f5bb11934"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-linux-amd64",
-          "checksum": "594f6e669fc542773cf15b452be286048b961c8d1b16d4197e6fbb46b7032be1"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-linux-amd64",
+          "checksum": "af7e8cc70d6200508e0d0ddf706c2400f175cb1300698dde75e50a602f5266a7"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-linux-arm64",
-          "checksum": "94f4016182fcb3b74f09b207f9105d81bfdee7339cc7508b5e385758714f7262"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-linux-arm64",
+          "checksum": "121db0542cf4e34605fff675ed5a4efeee05458bfcf5d4a460c029619a24b33a"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.0.0-beta.2/nexus-windows-amd64.exe",
-          "checksum": "7e0ffbd324a411fc811e340a38cdbfc2e826c212a83e58ab8da2fe51a8c16f42"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-windows-amd64.exe",
+          "checksum": "6888d689c15278088680c355774fe9d8a34bc49a2a42f51803d54b751c4dd1cb"
         }
       }
     }
