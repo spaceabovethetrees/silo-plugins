@@ -3,8 +3,8 @@
     {
       "manifest": {
         "plugin_id": "community.nexus",
-        "version": "2.1.0-beta.1",
-        "checksum": "af7e8cc70d6200508e0d0ddf706c2400f175cb1300698dde75e50a602f5266a7",
+        "version": "2.1.0-beta.2",
+        "checksum": "aab9e56d3501676d7850797de9ee9e6421b862f031c45db5334cb2aee6e6b7e9",
         "silo_api_version": "v1",
         "presentation": {
           "display_name": "Nexus",
@@ -2101,20 +2101,20 @@
       "repo_url": "https://github.com/spaceabovethetrees/silo-plugins",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-darwin-arm64",
-          "checksum": "b7f5ae1691515adc04018df7b82222c57638af1fc2c6780288afd59f5bb11934"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.2/nexus-darwin-arm64",
+          "checksum": "504234f606d53c3445a5ce19dede6cf877ff5a0d9b8bfaca52b5b8dd2b8bebb1"
         },
         "linux/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-linux-amd64",
-          "checksum": "af7e8cc70d6200508e0d0ddf706c2400f175cb1300698dde75e50a602f5266a7"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.2/nexus-linux-amd64",
+          "checksum": "aab9e56d3501676d7850797de9ee9e6421b862f031c45db5334cb2aee6e6b7e9"
         },
         "linux/arm64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-linux-arm64",
-          "checksum": "121db0542cf4e34605fff675ed5a4efeee05458bfcf5d4a460c029619a24b33a"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.2/nexus-linux-arm64",
+          "checksum": "06d5e807d51d0037c679d07ed56c1f3b0f6dab3d8a8b2693e6b7df45c7c6ba98"
         },
         "windows/amd64": {
-          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.1/nexus-windows-amd64.exe",
-          "checksum": "6888d689c15278088680c355774fe9d8a34bc49a2a42f51803d54b751c4dd1cb"
+          "url": "https://github.com/spaceabovethetrees/silo-plugins/releases/download/nexus-v2.1.0-beta.2/nexus-windows-amd64.exe",
+          "checksum": "11a957e56f3e71f6252c20cab3349da227d1c3b847e2e3febe22f3a301c2e908"
         }
       }
     }
